@@ -1,0 +1,66 @@
+{
+ "key": "/onchain/networks/solana/tokens/3T7w1nD3NBkUrcu93cgfttRec3eKUKTs9fW4KmTDpump/info",
+ "path": "/onchain/networks/solana/tokens/3T7w1nD3NBkUrcu93cgfttRec3eKUKTs9fW4KmTDpump/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_3T7w1nD3NBkUrcu93cgfttRec3eKUKTs9fW4KmTDpump",
+   "type": "token",
+   "attributes": {
+    "address": "3T7w1nD3NBkUrcu93cgfttRec3eKUKTs9fW4KmTDpump",
+    "name": "DogCatFrogHippoSquirrelApe",
+    "symbol": "PVE",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/y110alo9md5315r79led8cs4d46e",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/c48u550wemtcebg08hjhviahy95m",
+     "small": "https://assets.geckoterminal.com/mek8214wmx7bfmlrbochmzi6uza1",
+     "large": "https://assets.geckoterminal.com/y110alo9md5315r79led8cs4d46e"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "munnyonly/status/2131315603084575040",
+    "description": "Launched on discord.gg/uxento",
+    "gt_score": 20.77922077922078,
+    "gt_score_details": {
+     "pool": 28.571,
+     "transaction": 0,
+     "creation": 0,
+     "info": 40,
+     "holders": 31.25
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T09:21:50Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "2VHc4naEUqNEncHhqxksbKqYSPGYuTJ3WunUZfe7YFAi",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 1.14,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:22:24.489Z"
+}

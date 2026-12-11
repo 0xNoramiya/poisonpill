@@ -1,0 +1,73 @@
+{
+ "key": "/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL/info",
+ "path": "/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+   "type": "token",
+   "attributes": {
+    "address": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+    "name": "Quantum Pepe",
+    "symbol": "QEPE",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/102180650/large/sw0fw9thlxak2tzzevt84bio2smz.?1796974878",
+    "image": {
+     "thumb": "https://coin-images.coingecko.com/coins/images/102180650/thumb/sw0fw9thlxak2tzzevt84bio2smz.?1796974878",
+     "small": "https://coin-images.coingecko.com/coins/images/102180650/small/sw0fw9thlxak2tzzevt84bio2smz.?1796974878",
+     "large": "https://coin-images.coingecko.com/coins/images/102180650/large/sw0fw9thlxak2tzzevt84bio2smz.?1796974878"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": "quantum-pepe",
+    "websites": [
+     "https://x.com/i/communities/2028979264826048852"
+    ],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "Qepe_OnSol",
+    "description": "",
+    "gt_score": 64.15584415584415,
+    "gt_score_details": {
+     "pool": 25.714,
+     "transaction": 100,
+     "creation": 0,
+     "info": 100,
+     "holders": 78.75
+    },
+    "gt_verified": true,
+    "categories": [
+     "Pepe"
+    ],
+    "gt_category_ids": [
+     "pepe"
+    ],
+    "holders": {
+     "count": 4014,
+     "distribution_percentage": {
+      "top_10": "27.8149",
+      "11_20": "9.1582",
+      "21_40": "9.8344",
+      "rest": "53.1925"
+     },
+     "last_updated": "2026-12-11T09:08:35Z"
+    },
+    "mint_authority": null,
+    "freeze_authority": null,
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "FZE77ZL6k7GhmBfwcxJSUkGAMKzCXiJ3RNcrbbRUPLJh",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-09T23:20:45.000Z",
+     "migrated_destination_pool_address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG"
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:09:52.135Z"
+}

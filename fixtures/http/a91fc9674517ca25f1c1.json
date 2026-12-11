@@ -1,0 +1,66 @@
+{
+ "key": "/onchain/networks/solana/tokens/BL5nGq182KqwRE1u199Lpt5vBN7XkxaDNS8nksrnpump/info",
+ "path": "/onchain/networks/solana/tokens/BL5nGq182KqwRE1u199Lpt5vBN7XkxaDNS8nksrnpump/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_BL5nGq182KqwRE1u199Lpt5vBN7XkxaDNS8nksrnpump",
+   "type": "token",
+   "attributes": {
+    "address": "BL5nGq182KqwRE1u199Lpt5vBN7XkxaDNS8nksrnpump",
+    "name": "HAVOC",
+    "symbol": "$HAVOC",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/yflcxu82er5pp93mvrgxqdbeo8nl",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/c8qfb6m6al9agse559ypi7mvdywf",
+     "small": "https://assets.geckoterminal.com/9kz7x2yifbr2tzuiuhhwnvw82y5n",
+     "large": "https://assets.geckoterminal.com/yflcxu82er5pp93mvrgxqdbeo8nl"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": null,
+    "description": "*$HAVOC is pure chaos in coin form. A neon gremlin with a rocket, built for Mayhem. Embrace the Havoc.*",
+    "gt_score": null,
+    "gt_score_details": {
+     "pool": 0,
+     "transaction": 0,
+     "creation": 0,
+     "info": 0,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T09:10:32Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "13XfHNQTeQ4yMkk7SX5rWTdfW8PDkYCB7hgkGCxJrZ8N",
+    "developer_holding_percentage": "0.44",
+    "launchpad_details": {
+     "graduation_percentage": 8.44,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:11:09.947Z"
+}

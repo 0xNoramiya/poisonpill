@@ -1,0 +1,110 @@
+{
+ "key": "/onchain/networks/solana/pools/1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+ "path": "/onchain/networks/solana/pools/1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.000366903065824573872990467072865854502848133383752704854109364275",
+    "base_token_price_native_currency": "0.00000655501196614784",
+    "quote_token_price_usd": "46629.029924881554190990460048558808186209562542901689678216901",
+    "quote_token_price_native_currency": "819.607637431809",
+    "base_token_price_quote_token": "0.00000000799774388",
+    "quote_token_price_base_token": "125035261.821721",
+    "address": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+    "name": "MOONCAT / WBTC",
+    "pool_name": "MOONCAT / WBTC",
+    "pool_fee_percentage": null,
+    "pool_created_at": "2026-12-11T01:02:09Z",
+    "fdv_usd": "354597.880522581",
+    "market_cap_usd": null,
+    "price_change_percentage": {
+     "m5": "5.216",
+     "m15": "-2.311",
+     "m30": "-13.649",
+     "h1": "-38.204",
+     "h6": "-13.411",
+     "h24": "731.371"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 24,
+      "sells": 33,
+      "buyers": 18,
+      "sellers": 23,
+      "unique_traders": 37
+     },
+     "m15": {
+      "buys": 126,
+      "sells": 122,
+      "buyers": 82,
+      "sellers": 79,
+      "unique_traders": 147
+     },
+     "m30": {
+      "buys": 332,
+      "sells": 254,
+      "buyers": 174,
+      "sellers": 155,
+      "unique_traders": 295
+     },
+     "h1": {
+      "buys": 930,
+      "sells": 650,
+      "buyers": 431,
+      "sellers": 400,
+      "unique_traders": 713
+     },
+     "h6": {
+      "buys": 13001,
+      "sells": 9563,
+      "buyers": 3839,
+      "sellers": 3497,
+      "unique_traders": 5200
+     },
+     "h24": {
+      "buys": 44004,
+      "sells": 34524,
+      "buyers": 9811,
+      "sellers": 7980,
+      "unique_traders": 11179
+     }
+    },
+    "volume_usd": {
+     "m5": "2578.5925404124",
+     "m15": "14644.1045011284",
+     "m30": "38984.0904031234",
+     "h1": "118531.331504017",
+     "h6": "1311775.00478754",
+     "h24": "4296594.68611181"
+    },
+    "reserve_in_usd": "59694.7636",
+    "locked_liquidity_percentage": "100.0"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "pumpswap",
+      "type": "dex"
+     }
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:34.621Z"
+}

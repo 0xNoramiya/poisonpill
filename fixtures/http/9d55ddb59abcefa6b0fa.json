@@ -1,0 +1,66 @@
+{
+ "key": "/onchain/networks/solana/tokens/2BXFJ4EpQJJxgVBGXJWL9rcJM8Km9cGtozSBrW7gpdyi/info",
+ "path": "/onchain/networks/solana/tokens/2BXFJ4EpQJJxgVBGXJWL9rcJM8Km9cGtozSBrW7gpdyi/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_2BXFJ4EpQJJxgVBGXJWL9rcJM8Km9cGtozSBrW7gpdyi",
+   "type": "token",
+   "attributes": {
+    "address": "2BXFJ4EpQJJxgVBGXJWL9rcJM8Km9cGtozSBrW7gpdyi",
+    "name": "Sunny Crab",
+    "symbol": "SUNNYCRA",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/rlm4la64ubwslcm8rvq2s0o9gurb",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/tglmxupozftkxhdl4xgnljyxz95k",
+     "small": "https://assets.geckoterminal.com/z8d1j2qi60jqfza7j7gcgimxo9ww",
+     "large": "https://assets.geckoterminal.com/rlm4la64ubwslcm8rvq2s0o9gurb"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": null,
+    "description": "Sunny Crab. Just a crab on Solana.",
+    "gt_score": null,
+    "gt_score_details": {
+     "pool": 0,
+     "transaction": 0,
+     "creation": 0,
+     "info": 0,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": null
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "7JXZxeQ2TUjJyZw1mdME2GYNeWvyUE6SmiSw39NJMxZs",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 2.85,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:11:04.875Z"
+}

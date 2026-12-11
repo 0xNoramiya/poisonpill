@@ -1,0 +1,50 @@
+{
+ "key": "/onchain/simple/networks/solana/token_price/DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn,FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump,A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL,BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump?include_24hr_price_change=true&include_24hr_vol=true&include_market_cap=true&include_total_reserve_in_usd=true",
+ "path": "/onchain/simple/networks/solana/token_price/DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn,FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump,A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL,BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
+ "query": {
+  "include_24hr_price_change": "true",
+  "include_24hr_vol": "true",
+  "include_market_cap": "true",
+  "include_total_reserve_in_usd": "true"
+ },
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "3492431f-4ee9-4e6d-8dbe-c9294a026f67",
+   "type": "simple_token_price",
+   "attributes": {
+    "token_prices": {
+     "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": "0.000272004294314235246300074946732700201694293052655523573787342544",
+     "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": "0.000207454267909314688501363408615505648534253352750615832469297684",
+     "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn": "0.0000378967176149977404276876130868730635093030684219380301670574245",
+     "FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump": "0.00000454660086296065503330129138057704031983927021614179435022173689"
+    },
+    "market_cap_usd": {
+     "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": null,
+     "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": null,
+     "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn": null,
+     "FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump": null
+    },
+    "h24_volume_usd": {
+     "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": "2233723.68109167",
+     "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": "179010.68822988",
+     "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn": "6228.4342604428",
+     "FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump": "803.888546061"
+    },
+    "h24_price_change_percentage": {
+     "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": "-49.4617046607045",
+     "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": "-63.71523788427158",
+     "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn": "-26.013500287904424",
+     "FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump": "-44.92188131437452"
+    },
+    "total_reserve_in_usd": {
+     "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": "30352.0032642880390644686505134",
+     "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": "15420.535053397598824618843851",
+     "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn": "6307.0012943423008694345626427",
+     "FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump": "2246.36514193054489979295394812"
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T11:02:23.083Z"
+}

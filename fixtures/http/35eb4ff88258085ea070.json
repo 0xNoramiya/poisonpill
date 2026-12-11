@@ -1,0 +1,19 @@
+{
+ "key": "/onchain/pools/megafilter?checks=no_honeypot,good_gt_score&h24_volume_usd_min=100000&include=base_token,dex&jq_filter=.data[] | {name: .attributes.name, address: .attributes.address, reserve: .attributes.reserve_in_usd, vol24h: .attributes.volume_usd.h24, h1: .attributes.price_change_percentage.h1, h24: .attributes.price_change_percentage.h24, base: .relationships.base_token.data.id}&networks=solana&reserve_in_usd_min=20000&sort=h1_trending",
+ "path": "/onchain/pools/megafilter",
+ "query": {
+  "networks": "solana",
+  "checks": "no_honeypot,good_gt_score",
+  "reserve_in_usd_min": "20000",
+  "h24_volume_usd_min": "100000",
+  "sort": "h1_trending",
+  "include": "base_token,dex",
+  "jq_filter": ".data[] | {name: .attributes.name, address: .attributes.address, reserve: .attributes.reserve_in_usd, vol24h: .attributes.volume_usd.h24, h1: .attributes.price_change_percentage.h1, h24: .attributes.price_change_percentage.h24, base: .relationships.base_token.data.id}"
+ },
+ "status": 200,
+ "body": {
+  "data": [],
+  "included": []
+ },
+ "fetched_at": "2026-12-11T11:00:06.752Z"
+}

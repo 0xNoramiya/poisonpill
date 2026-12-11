@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "baseUrl": ".",
+    "paths": {
+      "@poisonpill/core": ["packages/core/src/index.ts"],
+      "@poisonpill/gateway": ["packages/gateway/src/index.ts"],
+      "@poisonpill/quarantine/core": ["packages/quarantine/src/core.ts"],
+      "@poisonpill/sak-adapter": ["packages/sak-adapter/src/index.ts"]
+    }
+  }
+}

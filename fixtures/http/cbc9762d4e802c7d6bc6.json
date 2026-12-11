@@ -1,0 +1,355 @@
+{
+ "key": "/onchain/networks/solana/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP?include=top_pools",
+ "path": "/onchain/networks/solana/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+ "query": {
+  "include": "top_pools"
+ },
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+   "type": "token",
+   "attributes": {
+    "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+    "name": "Super Inu",
+    "symbol": "SI",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/102178943/large/q628w8jis4oj4kojo982rwo68rje.?1790746669",
+    "coingecko_coin_id": "super-inu-2",
+    "total_supply": "993738531498269.0",
+    "normalized_total_supply": "993738531.498269",
+    "price_usd": "0.01286792767",
+    "fdv_usd": "12787355.5427835",
+    "total_reserve_in_usd": "321526.30006931988207541903623",
+    "volume_usd": {
+     "h24": "692053.767738385"
+    },
+    "market_cap_usd": "12787355.6489122",
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-09-21T15:45:00.000Z",
+     "migrated_destination_pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD"
+    }
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+       "type": "pool"
+      },
+      {
+       "id": "solana_AG1EhPjsBrkxQWkViuLXF6pQnHwfr9f9sdNneeoykcEJ",
+       "type": "pool"
+      },
+      {
+       "id": "solana_8uwFMFCUDi61rgT1e6bUuDEfaUcN6roSoL7qHkp2NtHk",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  },
+  "included": [
+   {
+    "id": "solana_B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0128679276665501338553366291160786284253317807207856197180972932",
+     "base_token_price_native_currency": "0.000220308450123218",
+     "quote_token_price_usd": "124.46322664798441149014569366916146084993702353870923567121044",
+     "quote_token_price_native_currency": "2.19056917701509",
+     "base_token_price_quote_token": "0.0001005713275",
+     "quote_token_price_base_token": "9943.1918103455",
+     "address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+     "name": "SI / NVDAx",
+     "pool_created_at": "2026-09-21T15:45:01Z",
+     "token_price_usd": "0.0128679276665501338553366291160786284253317807207856197180972932",
+     "fdv_usd": "12787355.5462117",
+     "market_cap_usd": "12787355.6523405",
+     "price_change_percentage": {
+      "m5": "3.59",
+      "m15": "3",
+      "m30": "1.7",
+      "h1": "-2.97",
+      "h6": "-6.28",
+      "h24": "-20.91"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 3,
+       "sells": 4,
+       "buyers": 2,
+       "sellers": 2,
+       "unique_traders": 4
+      },
+      "m15": {
+       "buys": 4,
+       "sells": 11,
+       "buyers": 3,
+       "sellers": 7,
+       "unique_traders": 10
+      },
+      "m30": {
+       "buys": 12,
+       "sells": 13,
+       "buyers": 7,
+       "sellers": 7,
+       "unique_traders": 13
+      },
+      "h1": {
+       "buys": 22,
+       "sells": 17,
+       "buyers": 12,
+       "sellers": 9,
+       "unique_traders": 20
+      },
+      "h6": {
+       "buys": 60,
+       "sells": 59,
+       "buyers": 28,
+       "sellers": 31,
+       "unique_traders": 57
+      },
+      "h24": {
+       "buys": 294,
+       "sells": 334,
+       "buyers": 159,
+       "sellers": 140,
+       "unique_traders": 284
+      }
+     },
+     "volume_usd": {
+      "m5": "177.2093490472",
+      "m15": "462.8505187224",
+      "m30": "2982.4606174852",
+      "h1": "4072.4986668601",
+      "h6": "20087.2260223931",
+      "h24": "163527.211253672"
+     },
+     "reserve_in_usd": "416641.9795"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "raydium",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_AG1EhPjsBrkxQWkViuLXF6pQnHwfr9f9sdNneeoykcEJ",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0125175171720490884106318225296009852032201347221332654016727776",
+     "base_token_price_native_currency": "0.000226066776465656",
+     "quote_token_price_usd": "56.818143675596914324363803662540684076205266768",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.0002260667765",
+     "quote_token_price_base_token": "4423.471753055",
+     "address": "AG1EhPjsBrkxQWkViuLXF6pQnHwfr9f9sdNneeoykcEJ",
+     "name": "SI / SOL",
+     "pool_created_at": "2026-09-21T16:26:48Z",
+     "token_price_usd": "0.0125175171720490884106318225296009852032201347221332654016727776",
+     "fdv_usd": "12439139.1305202",
+     "market_cap_usd": "12439139.2337589",
+     "price_change_percentage": {
+      "m5": "-1.96",
+      "m15": "0.9",
+      "m30": "-0.36",
+      "h1": "-5.19",
+      "h6": "-8.21",
+      "h24": "-20.43"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 5,
+       "sells": 2,
+       "buyers": 5,
+       "sellers": 2,
+       "unique_traders": 7
+      },
+      "m15": {
+       "buys": 21,
+       "sells": 4,
+       "buyers": 17,
+       "sellers": 4,
+       "unique_traders": 20
+      },
+      "m30": {
+       "buys": 22,
+       "sells": 7,
+       "buyers": 18,
+       "sellers": 6,
+       "unique_traders": 23
+      },
+      "h1": {
+       "buys": 29,
+       "sells": 14,
+       "buyers": 23,
+       "sellers": 11,
+       "unique_traders": 32
+      },
+      "h6": {
+       "buys": 94,
+       "sells": 53,
+       "buyers": 56,
+       "sellers": 36,
+       "unique_traders": 89
+      },
+      "h24": {
+       "buys": 364,
+       "sells": 308,
+       "buyers": 197,
+       "sellers": 142,
+       "unique_traders": 312
+      }
+     },
+     "volume_usd": {
+      "m5": "3142.4581926123",
+      "m15": "12223.8419154734",
+      "m30": "21420.1774957011",
+      "h1": "23014.0515490713",
+      "h6": "50812.3966820285",
+      "h24": "250387.57067722"
+     },
+     "reserve_in_usd": "249474.6085"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_8uwFMFCUDi61rgT1e6bUuDEfaUcN6roSoL7qHkp2NtHk",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0128207795516545487624144383892180226578178499711860626372184876",
+     "base_token_price_native_currency": "0.000220308450123218",
+     "quote_token_price_usd": "56.815234277811550908803799955981861211725664803",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.0002203084501",
+     "quote_token_price_base_token": "4539.090531665",
+     "address": "8uwFMFCUDi61rgT1e6bUuDEfaUcN6roSoL7qHkp2NtHk",
+     "name": "SI / SOL",
+     "pool_created_at": "2026-09-29T18:50:53Z",
+     "token_price_usd": "0.0128207795516545487624144383892180226578178499711860626372184876",
+     "fdv_usd": "12740502.64268",
+     "market_cap_usd": "12740502.7484199",
+     "price_change_percentage": {
+      "m5": "1.92",
+      "m15": "-0.75",
+      "m30": "-0.87",
+      "h1": "-2.64",
+      "h6": "-8.19",
+      "h24": "-20.29"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 9,
+       "sells": 25,
+       "buyers": 4,
+       "sellers": 3,
+       "unique_traders": 6
+      },
+      "m15": {
+       "buys": 65,
+       "sells": 30,
+       "buyers": 27,
+       "sellers": 7,
+       "unique_traders": 31
+      },
+      "m30": {
+       "buys": 87,
+       "sells": 44,
+       "buyers": 35,
+       "sellers": 18,
+       "unique_traders": 50
+      },
+      "h1": {
+       "buys": 103,
+       "sells": 58,
+       "buyers": 40,
+       "sellers": 26,
+       "unique_traders": 62
+      },
+      "h6": {
+       "buys": 334,
+       "sells": 187,
+       "buyers": 150,
+       "sellers": 96,
+       "unique_traders": 236
+      },
+      "h24": {
+       "buys": 1608,
+       "sells": 1207,
+       "buyers": 587,
+       "sellers": 513,
+       "unique_traders": 1003
+      }
+     },
+     "volume_usd": {
+      "m5": "1583.0918976709",
+      "m15": "4001.6425576823",
+      "m30": "6950.5059098898",
+      "h1": "9575.1613156273",
+      "h6": "34214.8601338059",
+      "h24": "219359.341007716"
+     },
+     "reserve_in_usd": "39136.9485"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora",
+       "type": "dex"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-11T09:10:23.663Z"
+}

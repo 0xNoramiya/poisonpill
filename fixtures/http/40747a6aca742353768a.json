@@ -1,0 +1,61 @@
+{
+ "key": "/onchain/networks/solana/tokens/7riD7DA5PfshjmsZr2benXMWe2J9DiSxV92sFJtykqkN/info",
+ "path": "/onchain/networks/solana/tokens/7riD7DA5PfshjmsZr2benXMWe2J9DiSxV92sFJtykqkN/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_7riD7DA5PfshjmsZr2benXMWe2J9DiSxV92sFJtykqkN",
+   "type": "token",
+   "attributes": {
+    "address": "7riD7DA5PfshjmsZr2benXMWe2J9DiSxV92sFJtykqkN",
+    "name": "AU79",
+    "symbol": "AU79",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/3iolz28xylb64wot1yp83pb5teqo",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/rcmagwy786oi2ltz97s54lvcxg3z",
+     "small": "https://assets.geckoterminal.com/cyfoen95bo7gnlpc784aim8wsqt5",
+     "large": "https://assets.geckoterminal.com/3iolz28xylb64wot1yp83pb5teqo"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "au79onsol",
+    "description": "Desc: To flip the gold market by redefining wealth preservation from physical vaults to digital dominance",
+    "gt_score": 28.31168831168831,
+    "gt_score_details": {
+     "pool": 77.143,
+     "transaction": 100,
+     "creation": 0,
+     "info": 40,
+     "holders": 25
+    },
+    "gt_verified": false,
+    "categories": [],
+    "gt_category_ids": [],
+    "holders": {
+     "count": 25,
+     "distribution_percentage": {
+      "top_10": "96.0221",
+      "11_20": "3.978",
+      "21_40": "0.0",
+      "rest": "-0.0001"
+     },
+     "last_updated": "2026-12-11T10:56:37Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "FFX8o9P7rKjLzvosV2wYtASPuLr3WonNacdeoq84HaEi",
+    "developer_holding_percentage": "90.74"
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T11:01:28.046Z"
+}

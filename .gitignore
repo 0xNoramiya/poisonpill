@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.keypair.json
+.cache/
+dist/
+apps/dashboard/dist/
+.vercel
+results/cache/
+*.log
+dist-packages/

@@ -1,0 +1,54 @@
+{
+  "name": "@poisonpill/sak-plugin",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Poison Pill for Solana Agent Kit v2: quarantined CoinGecko actions and a Guard in front of the agent's wallet, from one .use() call.",
+  "keywords": [
+    "solana-agent-kit",
+    "solana",
+    "coingecko",
+    "prompt-injection",
+    "ai-agents",
+    "security"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup"
+  },
+  "publishConfig": {
+    "access": "public",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      }
+    }
+  },
+  "dependencies": {
+    "@poisonpill/guard": "workspace:^",
+    "zod": "^3.25.0 || ^4.0.0"
+  },
+  "peerDependencies": {
+    "@solana/web3.js": "^1.98.0"
+  },
+  "devDependencies": {
+    "@poisonpill/core": "workspace:*",
+    "@poisonpill/quarantine": "workspace:*",
+    "@poisonpill/sak-adapter": "workspace:*",
+    "@solana/web3.js": "^1.99.0"
+  }
+}

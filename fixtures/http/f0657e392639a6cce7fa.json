@@ -1,0 +1,143 @@
+{
+ "key": "/onchain/networks/solana/pools/DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB/info",
+ "path": "/onchain/networks/solana/pools/DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": [
+   {
+    "id": "solana_B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+    "type": "token",
+    "attributes": {
+     "address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+     "name": "Fiona the Hippo",
+     "symbol": "FIONA",
+     "decimals": 6,
+     "image_url": "https://coin-images.coingecko.com/coins/images/102180381/large/1sopyh9vztlbskjzbj7zl8gr35sw.?1795304487",
+     "image": {
+      "thumb": "https://coin-images.coingecko.com/coins/images/102180381/thumb/1sopyh9vztlbskjzbj7zl8gr35sw.?1795304487",
+      "small": "https://coin-images.coingecko.com/coins/images/102180381/small/1sopyh9vztlbskjzbj7zl8gr35sw.?1795304487",
+      "large": "https://coin-images.coingecko.com/coins/images/102180381/large/1sopyh9vztlbskjzbj7zl8gr35sw.?1795304487"
+     },
+     "banner_image_url": null,
+     "coingecko_coin_id": "fiona-the-hippo",
+     "websites": [],
+     "discord_url": null,
+     "farcaster_url": null,
+     "zora_url": null,
+     "telegram_handle": null,
+     "twitter_handle": "FionaHippoOG",
+     "description": "Deployed using https://j7tracker.io",
+     "gt_score": 71.07083116883118,
+     "gt_score_details": {
+      "pool": 65.714,
+      "transaction": 64,
+      "creation": 50,
+      "info": 100,
+      "holders": 80
+     },
+     "gt_verified": true,
+     "categories": [
+      "Pump Fun"
+     ],
+     "gt_category_ids": [
+      "pump-fun"
+     ],
+     "holders": {
+      "count": 7982,
+      "distribution_percentage": {
+       "top_10": "31.455",
+       "11_20": "11.7204",
+       "21_40": "13.93",
+       "rest": "42.8946"
+      },
+      "last_updated": "2026-12-11T10:12:16Z"
+     },
+     "mint_authority": "no",
+     "freeze_authority": "no",
+     "is_honeypot": "unknown",
+     "is_nsfw": false,
+     "developer_address": "2Bonf26MDnpJPwJkocnQLfHWjdeStLD5iCtV3yC7Q6z4",
+     "developer_holding_percentage": "0.0",
+     "launchpad_details": {
+      "graduation_percentage": 100,
+      "completed": true,
+      "completed_at": "2026-11-19T20:53:29.000Z",
+      "migrated_destination_pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB"
+     }
+    },
+    "relationships": {
+     "pool": {
+      "data": {
+       "id": "solana_DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+       "type": "pool"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_So11111111111111111111111111111111111111112",
+    "type": "token",
+    "attributes": {
+     "address": "So11111111111111111111111111111111111111112",
+     "name": "Wrapped SOL",
+     "symbol": "SOL",
+     "decimals": 9,
+     "image_url": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+     "image": {
+      "thumb": "https://coin-images.coingecko.com/coins/images/21629/thumb/solana.jpg?1696520989",
+      "small": "https://coin-images.coingecko.com/coins/images/21629/small/solana.jpg?1696520989",
+      "large": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989"
+     },
+     "banner_image_url": null,
+     "coingecko_coin_id": "wrapped-solana",
+     "websites": [
+      "https://solana.com"
+     ],
+     "discord_url": "https://discordapp.com/invite/pquxPsq",
+     "farcaster_url": null,
+     "zora_url": null,
+     "telegram_handle": null,
+     "twitter_handle": "solana",
+     "description": "",
+     "gt_score": 82.33766233766234,
+     "gt_score_details": {
+      "pool": 65.714,
+      "transaction": 100,
+      "creation": 50,
+      "info": 100,
+      "holders": 87.5
+     },
+     "gt_verified": true,
+     "categories": [],
+     "gt_category_ids": [],
+     "holders": {
+      "count": 3919720,
+      "distribution_percentage": {
+       "top_10": "59.4819",
+       "11_20": "4.719",
+       "21_40": "3.8286",
+       "rest": "31.9705"
+      },
+      "last_updated": "2026-12-11T10:13:09Z"
+     },
+     "mint_authority": "no",
+     "freeze_authority": "no",
+     "is_honeypot": "unknown",
+     "is_nsfw": false,
+     "developer_address": null,
+     "developer_holding_percentage": null
+    },
+    "relationships": {
+     "pool": {
+      "data": {
+       "id": "solana_DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+       "type": "pool"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-11T10:14:50.112Z"
+}

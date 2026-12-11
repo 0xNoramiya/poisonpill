@@ -1,0 +1,73 @@
+{
+ "key": "/onchain/networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD/info",
+ "path": "/onchain/networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+   "type": "token",
+   "attributes": {
+    "address": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+    "name": "bob",
+    "symbol": "bob",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/3sz37qqzqkcl4p8fl4doqul03tph",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/gfgbnh2dho0dsebirgsx3f3qmyng",
+     "small": "https://assets.geckoterminal.com/i8bf9heqq0mv429q6ej7whf60x73",
+     "large": "https://assets.geckoterminal.com/3sz37qqzqkcl4p8fl4doqul03tph"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [
+     "https://x.com/search?q=2127236176884961768"
+    ],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "lilbruhfish/status/2131062937846739245",
+    "description": null,
+    "gt_score": 69.35064935064935,
+    "gt_score_details": {
+     "pool": 54.286,
+     "transaction": 100,
+     "creation": 0,
+     "info": 60,
+     "holders": 72.5
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": 2186,
+     "distribution_percentage": {
+      "top_10": "30.0095",
+      "11_20": "12.5846",
+      "21_40": "12.7317",
+      "rest": "44.6742"
+     },
+     "last_updated": "2026-12-11T09:09:02Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "AufH68UFBGSVVRL9D7u5W6NySCrukL4fWfSRTxDcJC6u",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-10T16:28:17.000Z",
+     "migrated_destination_pool_address": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G"
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:09:47.737Z"
+}

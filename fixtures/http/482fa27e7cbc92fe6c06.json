@@ -1,0 +1,18 @@
+{
+ "key": "/onchain/simple/networks/solana/token_price/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+ "path": "/onchain/simple/networks/solana/token_price/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "e2a71965-7aeb-4c3a-9b16-0e3e7c33784c",
+   "type": "simple_token_price",
+   "attributes": {
+    "token_prices": {
+     "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": "0.00444380642152351009468063528622518906692658232020204096163456568"
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:09:51.475Z"
+}

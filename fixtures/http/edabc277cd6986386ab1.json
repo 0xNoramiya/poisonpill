@@ -1,0 +1,66 @@
+{
+ "key": "/onchain/networks/solana/tokens/Gham9dhxYTJSGHtSVP8jG4c48TjpyEzJ19n1xd9Mpump/info",
+ "path": "/onchain/networks/solana/tokens/Gham9dhxYTJSGHtSVP8jG4c48TjpyEzJ19n1xd9Mpump/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_Gham9dhxYTJSGHtSVP8jG4c48TjpyEzJ19n1xd9Mpump",
+   "type": "token",
+   "attributes": {
+    "address": "Gham9dhxYTJSGHtSVP8jG4c48TjpyEzJ19n1xd9Mpump",
+    "name": "puchcoin",
+    "symbol": "puch",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/0d79470618lyvoyhlk4sgevv2qb6",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/cmy8aghd3tp7dpreryf5jyehj0b5",
+     "small": "https://assets.geckoterminal.com/awok8dfubf941n5orv59qs3lurb2",
+     "large": "https://assets.geckoterminal.com/0d79470618lyvoyhlk4sgevv2qb6"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": null,
+    "description": null,
+    "gt_score": null,
+    "gt_score_details": {
+     "pool": 0,
+     "transaction": 0,
+     "creation": 0,
+     "info": 0,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T09:11:03Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "9Mjs1ZUVt5hNGwx84S6DG7iH6DyszFTrLC1qaT6ugWKq",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 2.07,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:11:07.254Z"
+}

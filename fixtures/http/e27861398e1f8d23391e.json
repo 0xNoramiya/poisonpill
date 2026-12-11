@@ -1,0 +1,54 @@
+{
+ "key": "/onchain/networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+ "path": "/onchain/networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+   "type": "token",
+   "attributes": {
+    "address": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+    "name": "bob",
+    "symbol": "bob",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/3sz37qqzqkcl4p8fl4doqul03tph",
+    "coingecko_coin_id": null,
+    "total_supply": "967211452403032.0",
+    "normalized_total_supply": "967211452.403032",
+    "price_usd": "0.000100697442",
+    "fdv_usd": "97395.7190944986",
+    "total_reserve_in_usd": "13376.3669016567687629704472181",
+    "volume_usd": {
+     "h24": "2957944.13982328"
+    },
+    "market_cap_usd": null,
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-10T16:28:17.000Z",
+     "migrated_destination_pool_address": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G"
+    }
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+       "type": "pool"
+      },
+      {
+       "id": "solana_HgnKr4gViUbMjTSnorqCd66b8ZiNSMBRNiify1kDy7E8",
+       "type": "pool"
+      },
+      {
+       "id": "solana_H1cduZuc9S8VFG6Fv13ekzx3417F4mpztGDF1p9D9vHq",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:09:48.053Z"
+}

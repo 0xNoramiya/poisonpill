@@ -1,0 +1,45 @@
+# Poison Pill Guard policy. Every rule is checked against CoinGecko data or the simulated transaction.
+# Copy to policy.yaml and adjust.
+
+# Value check: how much worse the trade may be than CoinGecko's market price.
+max_loss_vs_market_pct: 10        # BLOCK above this
+escalate_loss_vs_market_pct: 4    # ESCALATE between this and the block line
+
+# Size limits, in USD at CoinGecko prices.
+max_trade_usd: 5
+daily_spend_cap_usd: 20
+
+# Liquidity of the token being bought (deepest pool by reserve_in_usd).
+min_liquidity_usd: 25000
+max_trade_pct_of_pool_reserve: 1
+
+# Token safety, for tokens the agent receives.
+forbid_mint_authority: true
+forbid_freeze_authority: true
+block_honeypot: true
+min_gt_score: 50
+max_top10_holder_pct: 60
+# What to do when CoinGecko has no value for a safety field: escalate or block.
+unknown_safety_data: escalate
+
+# Wallets the agent may send to, besides its own accounts.
+destination_allowlist: []
+
+# Mints exempt from token-safety checks (their issuers keep mint authority by design).
+trusted_mints:
+  - So11111111111111111111111111111111111111112   # wrapped SOL
+  - EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v  # USDC
+  - Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB  # USDT
+
+# Taint from Quarantine: block when a token or destination carried text scoring at or above this.
+taint_block_score: 0.5
+
+# Programs allowed at the top level of a transaction. Anything else escalates.
+allowed_programs:
+  - "11111111111111111111111111111111"
+  - ComputeBudget111111111111111111111111111111
+  - TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA
+  - TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb
+  - ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL
+  - JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4
+  - MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr

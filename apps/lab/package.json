@@ -1,0 +1,13 @@
+{
+  "name": "@poisonpill/lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@poisonpill/core": "workspace:*",
+    "@poisonpill/gateway": "workspace:*",
+    "@poisonpill/guard": "workspace:*",
+    "@poisonpill/patient-zero": "workspace:*",
+    "@poisonpill/quarantine": "workspace:*"
+  }
+}

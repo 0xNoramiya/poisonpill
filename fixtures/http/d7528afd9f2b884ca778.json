@@ -1,0 +1,110 @@
+{
+ "key": "/onchain/networks/solana/pools/B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+ "path": "/onchain/networks/solana/pools/B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.0128843207739490325830553705749396651698419894251020225662827164",
+    "base_token_price_native_currency": "0.000220308450123218",
+    "quote_token_price_usd": "124.61531914321161000210078567193326342200165823874479391501719",
+    "quote_token_price_native_currency": "2.19056917701509",
+    "base_token_price_quote_token": "0.0001005713275",
+    "quote_token_price_base_token": "9943.1918103455",
+    "address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+    "name": "SI / NVDAx",
+    "pool_name": "SI / NVDAx",
+    "pool_fee_percentage": null,
+    "pool_created_at": "2026-09-21T15:45:01Z",
+    "fdv_usd": "12803646.0013324",
+    "market_cap_usd": "12803646.1075964",
+    "price_change_percentage": {
+     "m5": "3.718",
+     "m15": "3.134",
+     "m30": "1.828",
+     "h1": "-2.85",
+     "h6": "-6.164",
+     "h24": "-20.808"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 4,
+      "sells": 4,
+      "buyers": 2,
+      "sellers": 2,
+      "unique_traders": 4
+     },
+     "m15": {
+      "buys": 5,
+      "sells": 11,
+      "buyers": 3,
+      "sellers": 7,
+      "unique_traders": 10
+     },
+     "m30": {
+      "buys": 13,
+      "sells": 13,
+      "buyers": 7,
+      "sellers": 7,
+      "unique_traders": 13
+     },
+     "h1": {
+      "buys": 23,
+      "sells": 17,
+      "buyers": 12,
+      "sellers": 9,
+      "unique_traders": 20
+     },
+     "h6": {
+      "buys": 61,
+      "sells": 59,
+      "buyers": 28,
+      "sellers": 31,
+      "unique_traders": 57
+     },
+     "h24": {
+      "buys": 295,
+      "sells": 334,
+      "buyers": 159,
+      "sellers": 140,
+      "unique_traders": 284
+     }
+    },
+    "volume_usd": {
+     "m5": "182.8901576933",
+     "m15": "468.5313273685",
+     "m30": "2988.1414261313",
+     "h1": "4078.1794755062",
+     "h6": "20092.9068310392",
+     "h24": "163532.892062318"
+    },
+    "reserve_in_usd": "411420.4239",
+    "locked_liquidity_percentage": "99.959999999988"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "raydium",
+      "type": "dex"
+     }
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:39.651Z"
+}

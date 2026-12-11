@@ -1,0 +1,62 @@
+{
+ "key": "/onchain/networks/solana/tokens/3BysSbads17c3zSf2L5tyrAQeUcfvoPwUfLqJufapump/info",
+ "path": "/onchain/networks/solana/tokens/3BysSbads17c3zSf2L5tyrAQeUcfvoPwUfLqJufapump/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_3BysSbads17c3zSf2L5tyrAQeUcfvoPwUfLqJufapump",
+   "type": "token",
+   "attributes": {
+    "address": "3BysSbads17c3zSf2L5tyrAQeUcfvoPwUfLqJufapump",
+    "name": "R",
+    "symbol": "R",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/nndub55zp1h0m1kk9jxfv3qu6j7w",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/9a2kl5v9fvf87ombh38qi6bmh53z",
+     "small": "https://assets.geckoterminal.com/tqw01wehpjjsop8tc1vscwr0xgqg",
+     "large": "https://assets.geckoterminal.com/nndub55zp1h0m1kk9jxfv3qu6j7w"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": null,
+    "description": null,
+    "gt_score": null,
+    "gt_score_details": {
+     "pool": 0,
+     "transaction": 0,
+     "creation": 0,
+     "info": 0,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [],
+    "gt_category_ids": [],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T09:10:43Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "GQQaxo594tB6TS3WTWkErN3VEMgNDhJr9JkM35bB4ahj",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 20.29,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:11:04.101Z"
+}

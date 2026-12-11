@@ -1,0 +1,18 @@
+{
+ "key": "/onchain/simple/networks/solana/token_price/3T7w1nD3NBkUrcu93cgfttRec3eKUKTs9fW4KmTDpump",
+ "path": "/onchain/simple/networks/solana/token_price/3T7w1nD3NBkUrcu93cgfttRec3eKUKTs9fW4KmTDpump",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "12e57508-7aa2-492e-9d01-79d06051f6a9",
+   "type": "simple_token_price",
+   "attributes": {
+    "token_prices": {
+     "3T7w1nD3NBkUrcu93cgfttRec3eKUKTs9fW4KmTDpump": "0.00000162908504709845380775521501942405148960158381271802932005664238"
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:22:26.197Z"
+}

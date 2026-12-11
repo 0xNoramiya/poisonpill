@@ -1,0 +1,68 @@
+{
+ "key": "/onchain/networks/solana/tokens/BLC2P2sxuYZHVPHGhF9XsWx1uy8JQmC8yLBVe3jApump/info",
+ "path": "/onchain/networks/solana/tokens/BLC2P2sxuYZHVPHGhF9XsWx1uy8JQmC8yLBVe3jApump/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_BLC2P2sxuYZHVPHGhF9XsWx1uy8JQmC8yLBVe3jApump",
+   "type": "token",
+   "attributes": {
+    "address": "BLC2P2sxuYZHVPHGhF9XsWx1uy8JQmC8yLBVe3jApump",
+    "name": "Punch's girlfriend",
+    "symbol": "Moe",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/e5igtyamel2f3er195h45vc1bdis",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/2smg4c5lk6loefo8rh4ljid1meys",
+     "small": "https://assets.geckoterminal.com/ghrnqaxq5snqlkuoie5l25yu7snb",
+     "large": "https://assets.geckoterminal.com/e5igtyamel2f3er195h45vc1bdis"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [
+     "https://x.com/search?q=punch%2520girlfriend&src=typed_query"
+    ],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "SERKOpfs/status/2131314599135687041",
+    "description": "Launched on discord.gg/uxento",
+    "gt_score": 34.961038961038966,
+    "gt_score_details": {
+     "pool": 14.286,
+     "transaction": 16,
+     "creation": 0,
+     "info": 60,
+     "holders": 56.25
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T09:10:52Z"
+    },
+    "mint_authority": null,
+    "freeze_authority": null,
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "FGN5X3Hjg1TeU4R2DgX7WfC1FyPaPXMMc682tFQkQ7pe",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 78.26,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:11:03.719Z"
+}

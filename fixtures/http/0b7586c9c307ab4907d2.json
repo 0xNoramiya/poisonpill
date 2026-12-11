@@ -1,0 +1,54 @@
+{
+ "key": "/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+ "path": "/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+   "type": "token",
+   "attributes": {
+    "address": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+    "name": "MOONCAT",
+    "symbol": "MOONCAT",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/8xe85ub5rkyoua8stvci080tz52d",
+    "coingecko_coin_id": null,
+    "total_supply": "982795630405367.0",
+    "normalized_total_supply": "982795630.405367",
+    "price_usd": "0.0003661431936",
+    "fdv_usd": "359843.930808744",
+    "total_reserve_in_usd": "47271.5832536846532374834815522",
+    "volume_usd": {
+     "h24": "5472034.13588196"
+    },
+    "market_cap_usd": null,
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-11T01:02:08.000Z",
+     "migrated_destination_pool_address": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH"
+    }
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+       "type": "pool"
+      },
+      {
+       "id": "solana_AcRh3NSzDaSbEKbN5J47AaEN65UK5TCrchy1ioztKdMs",
+       "type": "pool"
+      },
+      {
+       "id": "solana_HNusqaRaJrvPA1Z7pzC6Rqjo3HTBzby1dBbdiJ1W8A3R",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:09:54.647Z"
+}

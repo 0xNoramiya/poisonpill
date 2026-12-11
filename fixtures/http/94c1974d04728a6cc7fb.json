@@ -1,0 +1,110 @@
+{
+ "key": "/onchain/networks/solana/pools/ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+ "path": "/onchain/networks/solana/pools/ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.000194285044649156354017346292013498629478392275759882819397967647",
+    "base_token_price_native_currency": "0.00000341556446852218",
+    "quote_token_price_usd": "46629.029924881554190990460048558808186209562542901689678216901",
+    "quote_token_price_native_currency": "819.539144609784",
+    "base_token_price_quote_token": "0.000000004167664828",
+    "quote_token_price_base_token": "239942519.651628",
+    "address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+    "name": "QEPE / WBTC",
+    "pool_name": "QEPE / WBTC",
+    "pool_fee_percentage": null,
+    "pool_created_at": "2026-12-09T23:20:45Z",
+    "fdv_usd": "186834.481971568",
+    "market_cap_usd": null,
+    "price_change_percentage": {
+     "m5": "3.79",
+     "m15": "5.106",
+     "m30": "-20.273",
+     "h1": "-42.178",
+     "h6": "16.669",
+     "h24": "-59.534"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 22,
+      "sells": 24,
+      "buyers": 20,
+      "sellers": 21,
+      "unique_traders": 38
+     },
+     "m15": {
+      "buys": 97,
+      "sells": 73,
+      "buyers": 54,
+      "sellers": 62,
+      "unique_traders": 108
+     },
+     "m30": {
+      "buys": 242,
+      "sells": 156,
+      "buyers": 132,
+      "sellers": 129,
+      "unique_traders": 229
+     },
+     "h1": {
+      "buys": 472,
+      "sells": 327,
+      "buyers": 213,
+      "sellers": 235,
+      "unique_traders": 390
+     },
+     "h6": {
+      "buys": 3945,
+      "sells": 2647,
+      "buyers": 1219,
+      "sellers": 1282,
+      "unique_traders": 1784
+     },
+     "h24": {
+      "buys": 19699,
+      "sells": 14293,
+      "buyers": 4730,
+      "sellers": 5186,
+      "unique_traders": 6827
+     }
+    },
+    "volume_usd": {
+     "m5": "2573.0172358243",
+     "m15": "9088.5011662612",
+     "m30": "28002.7546009019",
+     "h1": "53566.8460335601",
+     "h6": "414190.991149644",
+     "h24": "1950606.26752882"
+    },
+    "reserve_in_usd": "43337.982",
+    "locked_liquidity_percentage": "100.0"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "pumpswap",
+      "type": "dex"
+     }
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:34.261Z"
+}

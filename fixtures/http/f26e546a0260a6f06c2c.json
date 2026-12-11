@@ -1,0 +1,66 @@
+{
+ "key": "/onchain/networks/solana/tokens/856XcWivZTyUjSVpPXwRS1JtVXui7pbe5ENjK1Xvpump/info",
+ "path": "/onchain/networks/solana/tokens/856XcWivZTyUjSVpPXwRS1JtVXui7pbe5ENjK1Xvpump/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_856XcWivZTyUjSVpPXwRS1JtVXui7pbe5ENjK1Xvpump",
+   "type": "token",
+   "attributes": {
+    "address": "856XcWivZTyUjSVpPXwRS1JtVXui7pbe5ENjK1Xvpump",
+    "name": "Sota",
+    "symbol": "zetasol",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/a8yp428i277gi365xr9szhh58sw5",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/0l3kbar454d5b48usl9fzdkc8xxr",
+     "small": "https://assets.geckoterminal.com/46r2p01cvx5g99qg1t8ly1czkzwd",
+     "large": "https://assets.geckoterminal.com/a8yp428i277gi365xr9szhh58sw5"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "solana/status/2131060455770665342",
+    "description": "Are they thinking of him ",
+    "gt_score": null,
+    "gt_score_details": {
+     "pool": 0,
+     "transaction": 0,
+     "creation": 0,
+     "info": 0,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T09:10:26Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "ikwCroyRdz3uRk2Mdpc5vvi6aTBv5pCy5qMJnZsVQ1H",
+    "developer_holding_percentage": "1.85",
+    "launchpad_details": {
+     "graduation_percentage": null,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:11:11.626Z"
+}

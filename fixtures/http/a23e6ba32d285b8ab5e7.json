@@ -1,0 +1,23 @@
+{
+ "key": "/simple/token_price/solana?contract_addresses=8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump&include_24hr_change=true&include_24hr_vol=true&include_last_updated_at=true&include_market_cap=true&vs_currencies=usd",
+ "path": "/simple/token_price/solana",
+ "query": {
+  "contract_addresses": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+  "vs_currencies": "usd",
+  "include_market_cap": "true",
+  "include_24hr_vol": "true",
+  "include_24hr_change": "true",
+  "include_last_updated_at": "true"
+ },
+ "status": 200,
+ "body": {
+  "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": {
+   "usd": 0.00043703,
+   "usd_market_cap": 436976.2237085727,
+   "usd_24h_vol": 290575.2700199126,
+   "usd_24h_change": 62.34322962659756,
+   "last_updated_at": 1796987203
+  }
+ },
+ "fetched_at": "2026-12-11T11:06:58.573Z"
+}

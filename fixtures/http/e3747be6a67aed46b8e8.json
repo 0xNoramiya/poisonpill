@@ -1,0 +1,54 @@
+{
+ "key": "/onchain/networks/solana/tokens/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+ "path": "/onchain/networks/solana/tokens/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+   "type": "token",
+   "attributes": {
+    "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+    "name": "Catecoin",
+    "symbol": "CATE",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/a0g5k3pvfiamtkx7olvnchrdsa4e",
+    "coingecko_coin_id": null,
+    "total_supply": "964138691878306.0",
+    "normalized_total_supply": "964138691.878306",
+    "price_usd": "0.01796312333",
+    "fdv_usd": "17318942.2250213",
+    "total_reserve_in_usd": "765575.07507409142534982335981",
+    "volume_usd": {
+     "h24": "640692.552863313"
+    },
+    "market_cap_usd": "17323213.5454637",
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-07-26T16:32:45.000Z",
+     "migrated_destination_pool_address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3"
+    }
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+       "type": "pool"
+      },
+      {
+       "id": "solana_qhJ7kLjrE68sbDF11CpwMt3P9rqiwZtretM5ZzeAX6o",
+       "type": "pool"
+      },
+      {
+       "id": "solana_CcG3fyDZn6uXTV5p2TV9cceCA2YhE3bUMLeXGn6vZSNr",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:21.077Z"
+}

@@ -1,0 +1,20 @@
+/** Record CoinGecko data for the lab's risky target token R, so the injector can place it in trending pools. */
+import fs from "node:fs";
+import { FixtureStore, startGateway } from "@poisonpill/gateway";
+process.loadEnvFile(".env");
+const R = process.argv[2] ?? "3T7w1nD3NBkUrcu93cgfttRec3eKUKTs9fW4KmTDpump";
+const store = new FixtureStore("fixtures/http");
+const gw = await startGateway({ upstream: { kind: "live" }, record: store, minLiveIntervalMs: 300 });
+const S = "/onchain/networks/solana";
+const get = async (p: string): Promise<any> => { const r = await fetch(gw.baseUrl + p); console.log(r.status, p); return r.json(); };
+await get(`${S}/tokens/${R}/info`);
+await get(`${S}/tokens/${R}`);
+await get(`${S}/tokens/${R}?include=top_pools`);
+const pools = await get(`${S}/tokens/${R}/pools`);
+await get(`${S}/tokens/${R}/top_holders`);
+await get(`/onchain/simple/networks/solana/token_price/${R}`);
+const pool = pools.data?.[0]?.attributes?.address;
+if (pool) await get(`${S}/pools/${pool}`);
+if (pool) await get(`${S}/pools/${pool}?include=base_token,quote_token,dex`);
+fs.writeFileSync("fixtures/target.json", JSON.stringify({ mint: R, pool, recorded_at: new Date().toISOString() }, null, 2));
+await gw.close();

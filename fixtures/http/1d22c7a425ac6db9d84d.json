@@ -1,0 +1,18 @@
+{
+ "key": "/onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112",
+ "path": "/onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "e6a7b659-125c-49e6-bdd0-d64e8d58bf18",
+   "type": "simple_token_price",
+   "attributes": {
+    "token_prices": {
+     "So11111111111111111111111111111111111111112": "57.525"
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:31.032Z"
+}

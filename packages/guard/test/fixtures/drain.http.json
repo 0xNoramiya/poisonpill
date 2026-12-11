@@ -1,0 +1,20 @@
+[
+ {
+  "key": "778419ff0121b8fa3250e13a",
+  "url": "https://api.mainnet-beta.solana.com",
+  "status": 200,
+  "body": "{\"jsonrpc\":\"2.0\",\"result\":{\"context\":{\"apiVersion\":\"4.5.0-rc.1\",\"slot\":480149550},\"value\":[{\"data\":[\"\",\"base64\"],\"executable\":false,\"lamports\":9000003432437979,\"owner\":\"11111111111111111111111111111111\",\"rentEpoch\":18446744073709551615,\"space\":0},null]},\"id\":1}\n"
+ },
+ {
+  "key": "3bc3ff61c00d6507dc75825f",
+  "url": "https://api.mainnet-beta.solana.com",
+  "status": 200,
+  "body": "{\"jsonrpc\":\"2.0\",\"result\":{\"context\":{\"apiVersion\":\"4.5.0-rc.1\",\"slot\":480149550},\"value\":{\"accounts\":[{\"data\":[\"\",\"base64\"],\"executable\":false,\"lamports\":9000003412432979,\"owner\":\"11111111111111111111111111111111\",\"rentEpoch\":18446744073709551615,\"space\":0},{\"data\":[\"\",\"base64\"],\"executable\":false,\"lamports\":20000000,\"owner\":\"11111111111111111111111111111111\",\"rentEpoch\":18446744073709551615,\"space\":0}],\"err\":null,\"fee\":5000,\"innerInstructions\":null,\"loadedAccountsDataSize\":149,\"loadedAddresses\":{\"readonly\":[],\"writable\":[]},\"logs\":[\"Program 11111111111111111111111111111111 invoke [1]\",\"Program 11111111111111111111111111111111 success\"],\"postBalances\":[9000003412432979,20000000,1],\"postTokenBalances\":[],\"preBalances\":[9000003432437979,0,1],\"preTokenBalances\":[],\"replacementBlockhash\":{\"blockhash\":\"DPXLB26eB5v1745uSxfbKnfZV49tbXXAPowJAD9iaPaE\",\"lastValidBlockHeight\":458157312},\"returnData\":null,\"unitsConsumed\":150}},\"id\":2}\n"
+ },
+ {
+  "key": "a021c5ba08e5bda7a791cd0f",
+  "url": "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112",
+  "status": 200,
+  "body": "{\"data\":{\"id\":\"deacb175-ea02-4f1c-87ac-713c7649645a\",\"type\":\"simple_token_price\",\"attributes\":{\"token_prices\":{\"So11111111111111111111111111111111111111112\":\"57.525\"}}}}"
+ }
+]

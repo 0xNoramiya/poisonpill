@@ -1,0 +1,54 @@
+{
+ "key": "/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+ "path": "/onchain/networks/solana/tokens/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+   "type": "token",
+   "attributes": {
+    "address": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+    "name": "Lean Directory",
+    "symbol": "LDR",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/102180638/large/3wayc6rm6j1rrlmuc50femsmkflj.?1796871465",
+    "coingecko_coin_id": "lean-directory",
+    "total_supply": "950221103409005.0",
+    "normalized_total_supply": "950221103.409005",
+    "price_usd": "0.0001230331068",
+    "fdv_usd": "116908.65452351",
+    "total_reserve_in_usd": "12370.208295402932450456308053",
+    "volume_usd": {
+     "h24": "218580.621191969"
+    },
+    "market_cap_usd": "116908.65452351",
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-09T05:45:25.000Z",
+     "migrated_destination_pool_address": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ"
+    }
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+       "type": "pool"
+      },
+      {
+       "id": "solana_C9HVctNcuypfDrG7D9oMczfnKzrvihUctzFW6UM7eJW1",
+       "type": "pool"
+      },
+      {
+       "id": "solana_AEwTtoNPnpagRr2MxMjz8BPQeiAMs2dv66dyf2dk8Win",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:05.575Z"
+}

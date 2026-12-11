@@ -1,0 +1,58 @@
+{
+ "key": "/onchain/networks/solana/tokens/CfoqpH3ntZCk8kteJnzW85UcqsjJRgmdLHPxJLNSwntM/info",
+ "path": "/onchain/networks/solana/tokens/CfoqpH3ntZCk8kteJnzW85UcqsjJRgmdLHPxJLNSwntM/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_CfoqpH3ntZCk8kteJnzW85UcqsjJRgmdLHPxJLNSwntM",
+   "type": "token",
+   "attributes": {
+    "address": "CfoqpH3ntZCk8kteJnzW85UcqsjJRgmdLHPxJLNSwntM",
+    "name": "パンチ",
+    "symbol": "Punch",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/e7uaob5py1glimq6kxmaovdwzlas",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/c7jsb7mmiy31vso6dwby8h13jx1n",
+     "small": "https://assets.geckoterminal.com/hb5vhywn5al057fwcwd6zwoil546",
+     "large": "https://assets.geckoterminal.com/e7uaob5py1glimq6kxmaovdwzlas"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [
+     "https://x.com/Euphorbia10182/status/2018888215525269643"
+    ],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "ord1nary_fella/status/2019331973789909450",
+    "description": null,
+    "gt_score": 73.50649350649351,
+    "gt_score_details": {
+     "pool": 77.143,
+     "transaction": 100,
+     "creation": 0,
+     "info": 60,
+     "holders": 62.5
+    },
+    "gt_verified": false,
+    "categories": [],
+    "gt_category_ids": [],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T11:00:08Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "GQ6HuyFBEDAgWcZ9gTtdXBoiiQH69kx1YnnTkUAdU3Hu",
+    "developer_holding_percentage": "0.0"
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T11:01:27.684Z"
+}

@@ -1,0 +1,66 @@
+{
+ "key": "/onchain/networks/solana/tokens/28h7ff38QNBJbNAGSYrrmM9miTWAtZPX3WURms12pump/info",
+ "path": "/onchain/networks/solana/tokens/28h7ff38QNBJbNAGSYrrmM9miTWAtZPX3WURms12pump/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_28h7ff38QNBJbNAGSYrrmM9miTWAtZPX3WURms12pump",
+   "type": "token",
+   "attributes": {
+    "address": "28h7ff38QNBJbNAGSYrrmM9miTWAtZPX3WURms12pump",
+    "name": "OG rip punch",
+    "symbol": "Punch",
+    "decimals": 6,
+    "image_url": null,
+    "image": {
+     "thumb": null,
+     "small": null,
+     "large": null
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "BenjiDavis_/status/2024256023674908734",
+    "description": null,
+    "gt_score": null,
+    "gt_score_details": {
+     "pool": 0,
+     "transaction": 0,
+     "creation": 0,
+     "info": 0,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T09:10:51Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "Fc74D5WU5gjPreLd1VXNak7p8CEmSNutX6H7a2ZFU3v1",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": null,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:11:03.343Z"
+}

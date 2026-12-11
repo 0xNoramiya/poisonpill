@@ -1,0 +1,62 @@
+{
+ "key": "/onchain/networks/solana/tokens/AWnqRnoAh1BHNP7cewdYo9kxsBgVF3Hbv4EfGWEjFaeS/info",
+ "path": "/onchain/networks/solana/tokens/AWnqRnoAh1BHNP7cewdYo9kxsBgVF3Hbv4EfGWEjFaeS/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_AWnqRnoAh1BHNP7cewdYo9kxsBgVF3Hbv4EfGWEjFaeS",
+   "type": "token",
+   "attributes": {
+    "address": "AWnqRnoAh1BHNP7cewdYo9kxsBgVF3Hbv4EfGWEjFaeS",
+    "name": "Prediction Jelly",
+    "symbol": "JELLY",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/w3hqo69df3obscnrfyl867vf91qx",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/tpxjf3gysktjyi3fxmfe0mr0804j",
+     "small": "https://assets.geckoterminal.com/3uy81z00nofg5dbted97f21gelpp",
+     "large": "https://assets.geckoterminal.com/w3hqo69df3obscnrfyl867vf91qx"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": null,
+    "description": null,
+    "gt_score": null,
+    "gt_score_details": {
+     "pool": 0,
+     "transaction": 0,
+     "creation": 0,
+     "info": 0,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [],
+    "gt_category_ids": [],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T09:11:04Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "3Vudvw1Sioov5GtvUgRShQHd9kdPDHraWV6twZuqzmPF",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-11T09:09:59.000Z",
+     "migrated_destination_pool_address": "J17Pg9sDNbmVfnkZVF3DtS2ndhAiELfEoV5GZ1CCvyAS"
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:11:13.551Z"
+}

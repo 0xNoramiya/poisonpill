@@ -1,0 +1,15 @@
+[
+  {
+    "step": "close token accounts",
+    "accounts": [
+      "BskEuEQgKuonyAxGo3WTN5PhaRo185s7bK4aRpERXKeo"
+    ],
+    "signature": "5EydkbqmR3pRN6aM5NUoexg9JZMGDkUFvck8qZHUM77zC2UFXom7Gj1mudMVZks2dyaej6k1E1oppjjLikZBKuTh"
+  },
+  {
+    "step": "sweep",
+    "to": "6nhdztPjFS4Cg3dbPJfQfcSrPCU4DruHWhDRUAhrvGfb",
+    "lamports": 54896815,
+    "signature": "tXn89inKugDiBNhipPFDQ47w6GKpABpzmg2JsNPsBgxR3k8whPizSowP9F3YqcPwhjk3tUzqqmujuKEL6AJHANJ"
+  }
+]

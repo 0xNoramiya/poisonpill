@@ -1,0 +1,73 @@
+{
+ "key": "/onchain/networks/solana/tokens/FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump/info",
+ "path": "/onchain/networks/solana/tokens/FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump",
+   "type": "token",
+   "attributes": {
+    "address": "FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump",
+    "name": "ピングー",
+    "symbol": "Pingu",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/4mpt0x8kyy1sxinvs4jkdqfu74ay",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/t98n651up9q9mkf3bffy410etucv",
+     "small": "https://assets.geckoterminal.com/ej4qs2hon7zoz6fpzerv117s31vp",
+     "large": "https://assets.geckoterminal.com/4mpt0x8kyy1sxinvs4jkdqfu74ay"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [
+     "https://www.tiktok.com/search?q=Pingu&t=1756630589988"
+    ],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "i",
+    "description": null,
+    "gt_score": 18.505714285714284,
+    "gt_score_details": {
+     "pool": 42.857,
+     "transaction": 0,
+     "creation": 50,
+     "info": 0,
+     "holders": 45
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": 86,
+     "distribution_percentage": {
+      "top_10": "61.721",
+      "11_20": "18.9691",
+      "21_40": "13.5232",
+      "rest": "5.7867"
+     },
+     "last_updated": "2026-12-11T09:08:59Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "H37jBj8pRe8nnjCDkdZMrgeHQtXSpAzrx34uFfSGrEcu",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-11-24T07:00:57.000Z",
+     "migrated_destination_pool_address": "FD4NPwge71aEqp1Hkpd4Kth53rug5HbKtYDtqE64Bt7L"
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:30:04.407Z"
+}

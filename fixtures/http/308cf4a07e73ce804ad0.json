@@ -1,0 +1,17 @@
+{
+ "key": "/onchain/networks/solana/tokens/3T7w1nD3NBkUrcu93cgfttRec3eKUKTs9fW4KmTDpump/top_holders",
+ "path": "/onchain/networks/solana/tokens/3T7w1nD3NBkUrcu93cgfttRec3eKUKTs9fW4KmTDpump/top_holders",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_3T7w1nD3NBkUrcu93cgfttRec3eKUKTs9fW4KmTDpump",
+   "type": "top_holder",
+   "attributes": {
+    "last_updated_at": "2026-12-11T09:21:50.632Z",
+    "holders": []
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:22:25.874Z"
+}

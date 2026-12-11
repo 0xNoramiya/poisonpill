@@ -1,0 +1,54 @@
+{
+ "key": "/onchain/networks/solana/tokens/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+ "path": "/onchain/networks/solana/tokens/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+   "type": "token",
+   "attributes": {
+    "address": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+    "name": "Justice For Poppy",
+    "symbol": "Poppy",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/102180577/large/hkm10wz4mnqv77iqnqjk7n7iz0kz.?1796735867",
+    "coingecko_coin_id": "justice-for-poppy",
+    "total_supply": "962173701849609.0",
+    "normalized_total_supply": "962173701.849609",
+    "price_usd": "0.0004690841387",
+    "fdv_usd": "451340.422207948",
+    "total_reserve_in_usd": "31748.317594569080830037419626",
+    "volume_usd": {
+     "h24": "1189843.8905497"
+    },
+    "market_cap_usd": "451341.25363617",
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-07T15:25:48.000Z",
+     "migrated_destination_pool_address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL"
+    }
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+       "type": "pool"
+      },
+      {
+       "id": "solana_BH3nXUH281YCpTQV3ttFxK6J92dU16yVrsM37pmcQfYo",
+       "type": "pool"
+      },
+      {
+       "id": "solana_5D61GDiG586BZ3PQWaTEhx11xx9PWSjy85niWZ5oyR25",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:01.111Z"
+}

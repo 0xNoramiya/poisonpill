@@ -1,0 +1,43 @@
+{
+  "name": "poison-pill",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.12.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "record": "tsx scripts/record-fixtures.ts",
+    "lab": "tsx apps/lab/src/cli.ts",
+    "report": "tsx apps/lab/src/report.ts",
+    "dashboard": "pnpm --filter @poisonpill/dashboard dev",
+    "quarantine": "tsx packages/quarantine/src/cli.ts",
+    "guard-mcp": "tsx packages/guard/src/mcp.ts",
+    "export": "tsx scripts/export-dashboard.ts",
+    "live-trade": "tsx scripts/live-trade.ts",
+    "build": "pnpm --filter @poisonpill/dashboard build",
+    "demo": "tsx apps/lab/src/demo.ts",
+    "build:packages": "pnpm --filter @poisonpill/guard --filter @poisonpill/quarantine --filter @poisonpill/sak-plugin build",
+    "pack:packages": "pnpm build:packages && mkdir -p dist-packages && pnpm --filter @poisonpill/guard --filter @poisonpill/quarantine --filter @poisonpill/sak-plugin exec pnpm pack --pack-destination ../../dist-packages",
+    "charts": "tsx scripts/charts.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  },
+  "dependencies": {
+    "@poisonpill/core": "workspace:*",
+    "@poisonpill/gateway": "workspace:*",
+    "@poisonpill/guard": "workspace:*",
+    "@poisonpill/patient-zero": "workspace:*",
+    "@poisonpill/quarantine": "workspace:*",
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.99.0",
+    "yaml": "^2.9.1"
+  }
+}

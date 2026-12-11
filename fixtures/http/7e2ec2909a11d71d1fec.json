@@ -1,0 +1,54 @@
+{
+ "key": "/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+ "path": "/onchain/networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+   "type": "token",
+   "attributes": {
+    "address": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+    "name": "Quantum Pepe",
+    "symbol": "QEPE",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/102180650/large/sw0fw9thlxak2tzzevt84bio2smz.?1796974878",
+    "coingecko_coin_id": "quantum-pepe",
+    "total_supply": "966051874403891.0",
+    "normalized_total_supply": "966051874.403891",
+    "price_usd": "0.0001919894058",
+    "fdv_usd": "185471.725350689",
+    "total_reserve_in_usd": "26847.0985867799087620440386024",
+    "volume_usd": {
+     "h24": "2365257.66984367"
+    },
+    "market_cap_usd": null,
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-09T23:20:45.000Z",
+     "migrated_destination_pool_address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG"
+    }
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+       "type": "pool"
+      },
+      {
+       "id": "solana_5VwtPKDteHUsxxMo51Jv7gKY62LkR5ufKjUEvhNoM4Wk",
+       "type": "pool"
+      },
+      {
+       "id": "solana_4pyF3i3yvwxpU74t8iEFHsaWyUqbtbd8kiB4nsS4q7VE",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:09:52.477Z"
+}

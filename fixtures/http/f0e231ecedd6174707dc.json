@@ -1,0 +1,54 @@
+{
+ "key": "/onchain/networks/solana/tokens/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+ "path": "/onchain/networks/solana/tokens/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+   "type": "token",
+   "attributes": {
+    "address": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+    "name": "Bitcoin Pepe",
+    "symbol": "BITPE",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/pkqjkzgi4vl3wwyfsjvjijsldzn6",
+    "coingecko_coin_id": null,
+    "total_supply": "996386085611318.0",
+    "normalized_total_supply": "996386085.611318",
+    "price_usd": "0.00159978687",
+    "fdv_usd": "1594005.37763911",
+    "total_reserve_in_usd": "43789.0829135891579800867993",
+    "volume_usd": {
+     "h24": "2583502.33401056"
+    },
+    "market_cap_usd": null,
+    "launchpad_details": {
+     "graduation_percentage": null,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
+       "type": "pool"
+      },
+      {
+       "id": "solana_531GCxHKUaBtPGpi5G5MXB34jkZeypTyfhT2hnQqranm",
+       "type": "pool"
+      },
+      {
+       "id": "solana_EwJXmK6wZF3mh1iyqwc4pe18a7BnCtfj1L55BkwJuBZU",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:09:59.002Z"
+}

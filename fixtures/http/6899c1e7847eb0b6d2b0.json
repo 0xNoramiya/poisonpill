@@ -1,0 +1,58 @@
+{
+ "key": "/onchain/networks/solana/tokens/8PFLZ99B3L5L1SfE8PQ4ReZ6tfJMWMNpiVSGznuzB6rJ/info",
+ "path": "/onchain/networks/solana/tokens/8PFLZ99B3L5L1SfE8PQ4ReZ6tfJMWMNpiVSGznuzB6rJ/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_8PFLZ99B3L5L1SfE8PQ4ReZ6tfJMWMNpiVSGznuzB6rJ",
+   "type": "token",
+   "attributes": {
+    "address": "8PFLZ99B3L5L1SfE8PQ4ReZ6tfJMWMNpiVSGznuzB6rJ",
+    "name": "パンチ",
+    "symbol": "Punch",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/iwvz3js92jhpb7iqdszvkeoaledv",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/pzpz99z17d2e5kgjfm6p13crgy35",
+     "small": "https://assets.geckoterminal.com/gr3xydb7w7zofb86fvbsgdsa0y6r",
+     "large": "https://assets.geckoterminal.com/iwvz3js92jhpb7iqdszvkeoaledv"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [
+     "https://punchonsolana.live"
+    ],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "punch_on_sol",
+    "description": null,
+    "gt_score": 73.50649350649351,
+    "gt_score_details": {
+     "pool": 77.143,
+     "transaction": 100,
+     "creation": 0,
+     "info": 60,
+     "holders": 62.5
+    },
+    "gt_verified": false,
+    "categories": [],
+    "gt_category_ids": [],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T10:57:06Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "Fvteu6uFbFZcDpgMeuciJLnc6817GLgTe3XFXobRPkdQ",
+    "developer_holding_percentage": "0.0"
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T11:01:53.439Z"
+}

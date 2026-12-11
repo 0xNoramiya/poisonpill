@@ -1,0 +1,68 @@
+{
+ "key": "/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/info",
+ "path": "/onchain/networks/solana/tokens/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+   "type": "token",
+   "attributes": {
+    "address": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+    "name": "MOONCAT",
+    "symbol": "MOONCAT",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/8xe85ub5rkyoua8stvci080tz52d",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/lttb7d8me8prs68q07imiuc1p0wc",
+     "small": "https://assets.geckoterminal.com/87nen9c42q6wzrwj5yxwak4us06k",
+     "large": "https://assets.geckoterminal.com/8xe85ub5rkyoua8stvci080tz52d"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [
+     "https://etchy.fun/rune/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
+    ],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "xcad3z/status/2131192628548947990",
+    "description": null,
+    "gt_score": 58.526201298701295,
+    "gt_score_details": {
+     "pool": 37.143,
+     "transaction": 100,
+     "creation": 0,
+     "info": 60,
+     "holders": 62.5
+    },
+    "gt_verified": false,
+    "categories": [
+     "Urban Dictionary"
+    ],
+    "gt_category_ids": [
+     "urban-dictionary"
+    ],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T09:09:23Z"
+    },
+    "mint_authority": null,
+    "freeze_authority": null,
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": null,
+    "developer_holding_percentage": null,
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-11T01:02:08.000Z",
+     "migrated_destination_pool_address": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH"
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:09:54.320Z"
+}

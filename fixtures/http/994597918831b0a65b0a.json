@@ -1,0 +1,65 @@
+{
+ "key": "/onchain/networks/solana/tokens/CZkCS3eBLJQDFyHTQ4bZceF8GQkx16tTrA44x4amtkfU/info",
+ "path": "/onchain/networks/solana/tokens/CZkCS3eBLJQDFyHTQ4bZceF8GQkx16tTrA44x4amtkfU/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_CZkCS3eBLJQDFyHTQ4bZceF8GQkx16tTrA44x4amtkfU",
+   "type": "token",
+   "attributes": {
+    "address": "CZkCS3eBLJQDFyHTQ4bZceF8GQkx16tTrA44x4amtkfU",
+    "name": "Pumpchan",
+    "symbol": "PUMPCHAN",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/ig41wzlz9sc1iqx8x1xv2su82sss",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/wkyds7xej58dexnn518w6gusgrl8",
+     "small": "https://assets.geckoterminal.com/9zv5oudm8ivosogbe7gwvumou5li",
+     "large": "https://assets.geckoterminal.com/ig41wzlz9sc1iqx8x1xv2su82sss"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "a1lon9/status/2131077055324487750",
+    "description": "Launched on launchblitz.ai",
+    "gt_score": 28.31168831168831,
+    "gt_score_details": {
+     "pool": 77.143,
+     "transaction": 100,
+     "creation": 0,
+     "info": 40,
+     "holders": 25
+    },
+    "gt_verified": false,
+    "categories": [
+     "Urban Dictionary"
+    ],
+    "gt_category_ids": [
+     "urban-dictionary"
+    ],
+    "holders": {
+     "count": 24,
+     "distribution_percentage": {
+      "top_10": "96.9537",
+      "11_20": "3.0463",
+      "21_40": "0.0",
+      "rest": "0.0"
+     },
+     "last_updated": "2026-12-11T10:59:50Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "4nQC9YVMmdrhXHmwVjCXLTNtEYTVKhcXEmdEzb8WAKLf",
+    "developer_holding_percentage": "92.86"
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T11:01:28.409Z"
+}

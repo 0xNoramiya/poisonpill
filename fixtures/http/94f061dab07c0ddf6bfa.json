@@ -1,0 +1,54 @@
+{
+ "key": "/onchain/networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+ "path": "/onchain/networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "type": "token",
+   "attributes": {
+    "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+    "name": "TwoStrangers",
+    "symbol": "TWO",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/102180636/large/sje2wjw2pf30losm0bzis3h7mwup.?1796870949",
+    "coingecko_coin_id": "twostrangers",
+    "total_supply": "958952273221901.0",
+    "normalized_total_supply": "958952273.221901",
+    "price_usd": "0.0007704208586",
+    "fdv_usd": "738796.833711579",
+    "total_reserve_in_usd": "65060.695112766217929251636224",
+    "volume_usd": {
+     "h24": "5015637.58378354"
+    },
+    "market_cap_usd": "738796.875957413",
+    "launchpad_details": {
+     "graduation_percentage": 100,
+     "completed": true,
+     "completed_at": "2026-12-09T12:10:13.000Z",
+     "migrated_destination_pool_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+    }
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+       "type": "pool"
+      },
+      {
+       "id": "solana_cC5kYKLWpD1nmCwvb8YGtZjqNuyAbe58b8HeuZiAuJV",
+       "type": "pool"
+      },
+      {
+       "id": "solana_25HxocQbkUEiLKChAp9QPjNoxCDYtFBPfiX1AZx6KftX",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:09:45.795Z"
+}

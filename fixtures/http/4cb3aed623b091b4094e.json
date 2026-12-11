@@ -1,0 +1,37 @@
+{
+ "key": "/simple/token_price/solana?contract_addresses=NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump,6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx,GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH&include_24hr_change=true&include_24hr_vol=true&include_last_updated_at=true&include_market_cap=true&vs_currencies=usd",
+ "path": "/simple/token_price/solana",
+ "query": {
+  "contract_addresses": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump,6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx,GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+  "vs_currencies": "usd",
+  "include_market_cap": "true",
+  "include_24hr_vol": "true",
+  "include_24hr_change": "true",
+  "include_last_updated_at": "true"
+ },
+ "status": 200,
+ "body": {
+  "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": {
+   "usd": 0.00494788,
+   "usd_market_cap": 4359862.567030433,
+   "usd_24h_vol": 1933595.7003840313,
+   "usd_24h_change": 25.58931531610302,
+   "last_updated_at": 1796982552
+  },
+  "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
+   "usd": 0.00086944,
+   "usd_market_cap": 869177.9851050484,
+   "usd_24h_vol": 6.657146201788342,
+   "usd_24h_change": 110.77640961260956,
+   "last_updated_at": 1796982552
+  },
+  "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
+   "usd": 0.050458,
+   "usd_market_cap": 38207742.25255478,
+   "usd_24h_vol": 3478723.6008128566,
+   "usd_24h_change": -18.586262239337305,
+   "last_updated_at": 1796982552
+  }
+ },
+ "fetched_at": "2026-12-11T09:49:26.339Z"
+}

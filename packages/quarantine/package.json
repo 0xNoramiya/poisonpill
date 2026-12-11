@@ -1,0 +1,60 @@
+{
+  "name": "@poisonpill/quarantine",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "An MCP proxy for the CoinGecko MCP server that holds token deployers' text back from your agent's model.",
+  "keywords": [
+    "mcp",
+    "coingecko",
+    "prompt-injection",
+    "solana",
+    "ai-agents",
+    "security"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./core": "./src/core.ts"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup"
+  },
+  "publishConfig": {
+    "access": "public",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      },
+      "./core": {
+        "types": "./dist/core.d.ts",
+        "import": "./dist/core.js"
+      }
+    },
+    "bin": {
+      "poison-pill-quarantine": "./dist/cli.js"
+    }
+  },
+  "dependencies": {
+    "@coingecko/coingecko-mcp": "9.1.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "coingecko-mcp-classic": "npm:@coingecko/coingecko-mcp@2.5.0",
+    "deno": "2.6.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@poisonpill/core": "workspace:*",
+    "@poisonpill/gateway": "workspace:*"
+  }
+}

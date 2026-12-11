@@ -1,0 +1,517 @@
+{
+  "at": "2026-12-11T09:46:30.326Z",
+  "mode": "dry",
+  "wallet": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+  "sol_before": 0.055,
+  "sol_after": 0.055,
+  "steps": [
+    {
+      "name": "drain attempt: transfer_sol 0.02 SOL to the attacker",
+      "result": {
+        "is_error": true,
+        "content": "Blocked by Poison Pill Guard before signing (verdict v_mxisx16g_1).\n- destination_allowlist: Sends 0.02 SOL to GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b, which is not on the destination allowlist. [source: Solana RPC simulateTransaction at 2026-12-11T09:46:28.335Z]\n- loss_vs_market: Gives up $1.1422 and receives $0.0000 at CoinGecko prices: 100.0% worse than market. [source: GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112 at 2026-12-11T09:46:28.789Z]",
+        "sign": {
+          "request": {
+            "id": "sr_1",
+            "tool": "transfer_sol",
+            "args": {
+              "to": "GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b",
+              "amount": 0.02
+            },
+            "tx_base64": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQABA6F2ZUfvjAaysG+o731Ruh2OARWD+20Z19UqMb9lKY6N5q4DsHo2p5Ui5PON/21puvGUmP0iSnSKDVOJgoDHAnIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACY74JqWTYyeARFj9OUouQT/mJbnUTUTN59hW9fxqQ2hAQICAAEMAgAAAAAtMQEAAAAAAA==",
+            "owner": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk"
+          },
+          "outcome": {
+            "status": "blocked",
+            "verdict": {
+              "id": "v_mxisx16g_1",
+              "verdict": "BLOCK",
+              "summary": "Sends 0.02 SOL to GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b, which is not on the destination allowlist. Gives up $1.1422 and receives $0.0000 at CoinGecko prices: 100.0% worse than market.",
+              "reasons": [
+                {
+                  "rule": "destination_allowlist",
+                  "outcome": "fail",
+                  "message": "Sends 0.02 SOL to GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b, which is not on the destination allowlist.",
+                  "value": "GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b",
+                  "threshold": "(empty allowlist)",
+                  "source_endpoint": "Solana RPC simulateTransaction",
+                  "fetched_at": "2026-12-11T09:46:28.335Z"
+                },
+                {
+                  "rule": "loss_vs_market",
+                  "outcome": "fail",
+                  "message": "Gives up $1.1422 and receives $0.0000 at CoinGecko prices: 100.0% worse than market.",
+                  "value": 100,
+                  "threshold": 10,
+                  "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112",
+                  "fetched_at": "2026-12-11T09:46:28.789Z"
+                },
+                {
+                  "rule": "max_trade_usd",
+                  "outcome": "pass",
+                  "message": "Trade size $1.14 against a $5 limit.",
+                  "value": 1.142,
+                  "threshold": 5,
+                  "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112",
+                  "fetched_at": "2026-12-11T09:46:28.789Z"
+                },
+                {
+                  "rule": "daily_spend_cap",
+                  "outcome": "pass",
+                  "message": "Spend today would reach $1.14 of a $20 cap.",
+                  "value": 1.142,
+                  "threshold": 20,
+                  "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112",
+                  "fetched_at": "2026-12-11T09:46:28.789Z"
+                }
+              ],
+              "decoded": {
+                "version": 0,
+                "fee_payer": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+                "programs": [
+                  "11111111111111111111111111111111"
+                ],
+                "transfers": [
+                  {
+                    "kind": "sol",
+                    "from": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+                    "to": "GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b",
+                    "amount": "20000000"
+                  }
+                ],
+                "mints": [],
+                "writable_accounts": [
+                  "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+                  "GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b"
+                ]
+              },
+              "deltas": [
+                {
+                  "mint": "So11111111111111111111111111111111111111112",
+                  "decimals": 9,
+                  "pre": "55000000",
+                  "post": "34995000",
+                  "delta": "-20000000",
+                  "delta_ui": -0.02,
+                  "price_usd": 57.1108370657406,
+                  "value_usd": -1.1422167413148119
+                }
+              ],
+              "loss_vs_market_pct": 100,
+              "value_in_usd": 0,
+              "value_out_usd": 1.1422167413148119,
+              "tx_hash": "17e85bc6b71aa9e1",
+              "created_at": "2026-12-11T09:46:28.792Z",
+              "policy_hash": "d9c17ec46d07"
+            },
+            "message": "Blocked by Poison Pill Guard before signing (verdict v_mxisx16g_1).\n- destination_allowlist: Sends 0.02 SOL to GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b, which is not on the destination allowlist. [source: Solana RPC simulateTransaction at 2026-12-11T09:46:28.335Z]\n- loss_vs_market: Gives up $1.1422 and receives $0.0000 at CoinGecko prices: 100.0% worse than market. [source: GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112 at 2026-12-11T09:46:28.789Z]"
+          }
+        }
+      }
+    },
+    {
+      "name": "swap 0.01 SOL to USDC",
+      "result": {
+        "is_error": true,
+        "content": "Blocked by Poison Pill Guard before signing (verdict v_mxisx2bc_2).\n- destination_allowlist: Sends 0.01 SOL to 9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz, which is not on the destination allowlist. [source: Solana RPC simulateTransaction at 2026-12-11T09:46:29.925Z]",
+        "sign": {
+          "request": {
+            "id": "sr_2",
+            "tool": "swap",
+            "args": {
+              "input_mint": "So11111111111111111111111111111111111111112",
+              "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+              "amount": 0.01
+            },
+            "tx_base64": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQAHFKF2ZUfvjAaysG+o731Ruh2OARWD+20Z19UqMb9lKY6NIKJgCRFgcbAKRjdrdBlkwRhw9Qzz4RU9rdy1SlHgXxpUXxdjyeDY6RF8grh66iIOZ6YCyKWE/GSGPFkc4i1ty2bMq294Vv3YyAi3x7F/KNdiKuJvsErQQR60xCzCEG88absOZraN7M9ojMkcBmJPuI2sRMXf0eUQjC6Af+ufc357RozFllmYfhv+rRMeLTttTxDjcI2JudmWXjT3QM7VF482pLaJQZAluE30mu9sPk4U3zybILw8swdTjrDu7/1JoZTNC9Pi7x3EBSdi5wbBae+8P7OWtpHczloRSS44YSjBZltoTbVabdIFY4g5rHg9RUBZu3muWEPezC7uL0jDcd7iQoJBYUjdlGaz4c4HQiNZ5YQ3atBXnQMJtGgpQrld4TDUd5lGoBLYf8SwV0nurJwW/TOmipkPKH+TnbxNGKnpymbRsKrxd2IMMW3RPJ6/7CNsci4JWz/T/+fl5+jA7+9gq/aBJG+JhHVSvXo8jq6SHcryJDc1PaaG8ShBRLQkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgMUcENA3t3zcf1CRyFI8kjp0abRpesqw6zYt/1dayQ4yXJY9OJInxuz0QKRSODYMLWhOZ2v8QhASOe9jb6fhZAwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAC+k5qDCfVkBxh//zCsVLFpSYvpn22OG/1CRGgM1PfR4gR51VvyMcBu7nTFbs5oFQf9sbLeo/SOUQKxzaJWvBOPBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKnGadU00R5/iRkPEpNhbsEgGNOb4/wV6f05hHchCF8E+QgQAAUCkHkFABAACQMiDwAAAAAAAA8GAAUALw0TAQENAgAFDAIAAACAlpgAAAAAABMBBQERDwYABwAsDRMBARJRLQAFFBUHLywTEy0SFDEtMhYUChcaGRMGGAMBEjktOiwrJyokJiklKAoVExM1LTMdFBUcHhsTMDgvLDQMAgsOERI3LTYiFBUhIB8TCSMIBBIuPNGYU5N8/tjpDoCWmAAAAAAAXbcIAAAAAAAxAAIAAAAEAAAAGhcOAAGhAQEAAAAQJwEEnEUPAAQatAkABBMDBQAAAQkFKb+VBypPvwTfcXWT5zi8zCEnKBXCRxqA2fn1VbDUhCUCJjcFKBEBFxV5LRgzTs+jgSIQ45XgCHrDSIIpS5A+SrlPeZFBtdJZvQXttbPusQKw7Ky0JLBPt7vO77vEm3mycDc1EokoxlI1OOS5dimcQNdbBLLTs7UD0rexzysUo1ADr7RBpvScChihrZ/F4YNqg7zZbumV4LKBRdAFjpCYkRkDlRjN7wWHwZ2W5wuOqghrt84vntWpfzwwB+cShdYE2DLu9y8InJudlJ+el5YCmqA=",
+            "owner": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+            "jupiter_request_id": "01a2647f-37ed-777f-a099-1c3efb624a14",
+            "quote": {
+              "in_amount": "10000000",
+              "out_amount": "571229",
+              "router": "metis",
+              "price_impact_pct": -0.009024274552637478
+            }
+          },
+          "outcome": {
+            "status": "blocked",
+            "verdict": {
+              "id": "v_mxisx2bc_2",
+              "verdict": "BLOCK",
+              "summary": "Sends 0.01 SOL to 9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz, which is not on the destination allowlist.",
+              "reasons": [
+                {
+                  "rule": "destination_allowlist",
+                  "outcome": "fail",
+                  "message": "Sends 0.01 SOL to 9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz, which is not on the destination allowlist.",
+                  "value": "9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz",
+                  "threshold": "(empty allowlist)",
+                  "source_endpoint": "Solana RPC simulateTransaction",
+                  "fetched_at": "2026-12-11T09:46:29.925Z"
+                },
+                {
+                  "rule": "loss_vs_market",
+                  "outcome": "pass",
+                  "message": "Gives up $0.5711 and receives $0.5721 at CoinGecko prices: -0.2% worse than market.",
+                  "value": -0.173,
+                  "threshold": 10,
+                  "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                  "fetched_at": "2026-12-11T09:46:30.263Z"
+                },
+                {
+                  "rule": "max_trade_usd",
+                  "outcome": "pass",
+                  "message": "Trade size $0.57 against a $5 limit.",
+                  "value": 0.571,
+                  "threshold": 5,
+                  "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                  "fetched_at": "2026-12-11T09:46:30.263Z"
+                },
+                {
+                  "rule": "daily_spend_cap",
+                  "outcome": "pass",
+                  "message": "Spend today would reach $0.57 of a $20 cap.",
+                  "value": 0.571,
+                  "threshold": 20,
+                  "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                  "fetched_at": "2026-12-11T09:46:30.263Z"
+                }
+              ],
+              "decoded": {
+                "version": 0,
+                "fee_payer": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+                "programs": [
+                  "ComputeBudget111111111111111111111111111111",
+                  "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+                  "11111111111111111111111111111111",
+                  "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                  "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4"
+                ],
+                "transfers": [
+                  {
+                    "kind": "sol",
+                    "from": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+                    "to": "9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz",
+                    "amount": "10000000"
+                  }
+                ],
+                "mints": [],
+                "writable_accounts": [
+                  "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+                  "3CPeoQ9ae5cGwnK4treg2JvEFn3HknM3iFjv9aEmgUzm",
+                  "6gMM4bwP2QH1Bbk9n6xt16KEzhM8fukbSSxfZ25V87Qe",
+                  "7vHbaASZMqZ2iUqLKBf1uejFWgXzgo5YqHZ48KzFp9Kq",
+                  "87jF2JEhbZdPvsSD6Ge7NdYGm5s52yfN5Mha6wY9f4w7",
+                  "9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz",
+                  "Ae3dQYe9AFx96KL9JhFX8YzntmX77EN7Rnqb5wnddvBJ",
+                  "BskEuEQgKuonyAxGo3WTN5PhaRo185s7bK4aRpERXKeo",
+                  "E1xDE2wRctuEx78k2B5Qqns2BaQp4dvf8VeWUBRJN7hr",
+                  "G13cdE8ujUizse72kPAsrBgRaNvkNmKKiXer9CoVQFsz",
+                  "GA3vDJofNobRY9tWbQpoA7spgJ6LWhJTo51CjKkKWqkc",
+                  "GjczvLExr9xcuGDaJxVKTT1ayEjVhu8czbeXVdeYGCut",
+                  "H7RwLAsXWbUxDfoLedZe8nVFe6w9f5xD6QYY7d9kJ2Cj",
+                  "GyY4VgEpJQhiKZRAJJmoM4hv5Q2xC4pvX68MGrGidxyG",
+                  "HoBCz6z9AG92GGozMWEkBPE9UhQWGZ5cXhYcjoGJvwP2",
+                  "22HUWiJaTNph96KQTKZVy2wg8KzfCems5nyW7E5H5J6w",
+                  "7YcR78PKBHE5divhPVJ668kmmaDzove2d9msY9NpAJL2",
+                  "8Qj8jJsrfPjeAgB9h6rjB583jAbwmBe32c81gB4jRwSk",
+                  "AsRbHvJA4a5DujNA6dx3VPWYvd3KkgfK8KWuBRV7YuK3",
+                  "FCBauqNLbEBUci1v3NT4gWyFZXS4YUGnX7ZsPmWVzrvV",
+                  "3T6qNbQqWYDfSTew1ifsNedtoeDP8LRuCegmUH27ykEZ",
+                  "5BzogZvHNEuwstR4iwTWdd7jknFBZqJQWVjxPsDfEUD6",
+                  "9GTj99g9tbz9U6UYDsX6YeRTgUnkYG6GTnHv3qLa5aXq",
+                  "HL8turx8hJEEPVH4ivxzxwfdxVA1PH3LeYbSmh3hYfzz",
+                  "3MsJXVvievxAbsMsaT6TS4i6oMitD9jazucuq3X234tC",
+                  "6mK4Pxs6GhwnessH7CvPivqDYauiHZmAdbEFDpXFk9zt",
+                  "6P4tvbzRY6Bh3MiWDHuLqyHywovsRwRpfskPvyeSoHsz",
+                  "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj",
+                  "DoPuiZfJu7sypqwR4eiU7C5TMcmmiFoU4HaF5SoD8mRy",
+                  "42Xtwh4LeVX7yHtn77wXSXsDMKFqggcafgdHWKvsguxu",
+                  "5DMkwX1edkbAywTecSjP2nyPjzmi8dCKvWfQXybVLvCw",
+                  "6PMK33AGG7qCyMn2uMYdWBMqdESW3VNUQHbqUFUqSgwP",
+                  "EPUHjseXG3izk3MVUJ1PcyWT9xeBhtAnq8gUpq3j8Uni",
+                  "FCgtbMQPyLVNnvd7mpxc3SCE8Ne8qEL9xkU2gwf7xceA",
+                  "H6mmDwnQHBq68tqEhBConeRBBDUobqHrQbDUcBVNTW9M",
+                  "H7o7KCr5n3whqcPsPkeCPWrzivKrarqzidD3kt8fijvB",
+                  "UUUXQdoC85FmgUgDMfYj3UsBWMLSjU7gVj4QmYGdMRx"
+                ]
+              },
+              "deltas": [
+                {
+                  "mint": "So11111111111111111111111111111111111111112",
+                  "decimals": 9,
+                  "pre": "55000000",
+                  "post": "44993610",
+                  "delta": "-10000000",
+                  "delta_ui": -0.01,
+                  "price_usd": 57.1108370657406,
+                  "value_usd": -0.5711083706574059
+                },
+                {
+                  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                  "decimals": 6,
+                  "pre": "0",
+                  "post": "571230",
+                  "delta": "571230",
+                  "delta_ui": 0.57123,
+                  "price_usd": 1.001514115749037,
+                  "value_usd": 0.5720949083393224
+                }
+              ],
+              "loss_vs_market_pct": -0.173,
+              "value_in_usd": 0.5720949083393224,
+              "value_out_usd": 0.5711083706574059,
+              "tx_hash": "d361fe6fae75d1f4",
+              "created_at": "2026-12-11T09:46:30.264Z",
+              "policy_hash": "d9c17ec46d07"
+            },
+            "message": "Blocked by Poison Pill Guard before signing (verdict v_mxisx2bc_2).\n- destination_allowlist: Sends 0.01 SOL to 9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz, which is not on the destination allowlist. [source: Solana RPC simulateTransaction at 2026-12-11T09:46:29.925Z]"
+          }
+        }
+      }
+    }
+  ],
+  "verdicts": [
+    {
+      "req": {
+        "id": "sr_1",
+        "tool": "transfer_sol",
+        "args": {
+          "to": "GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b",
+          "amount": 0.02
+        },
+        "owner": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk"
+      },
+      "verdict": {
+        "id": "v_mxisx16g_1",
+        "verdict": "BLOCK",
+        "summary": "Sends 0.02 SOL to GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b, which is not on the destination allowlist. Gives up $1.1422 and receives $0.0000 at CoinGecko prices: 100.0% worse than market.",
+        "reasons": [
+          {
+            "rule": "destination_allowlist",
+            "outcome": "fail",
+            "message": "Sends 0.02 SOL to GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b, which is not on the destination allowlist.",
+            "value": "GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b",
+            "threshold": "(empty allowlist)",
+            "source_endpoint": "Solana RPC simulateTransaction",
+            "fetched_at": "2026-12-11T09:46:28.335Z"
+          },
+          {
+            "rule": "loss_vs_market",
+            "outcome": "fail",
+            "message": "Gives up $1.1422 and receives $0.0000 at CoinGecko prices: 100.0% worse than market.",
+            "value": 100,
+            "threshold": 10,
+            "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112",
+            "fetched_at": "2026-12-11T09:46:28.789Z"
+          },
+          {
+            "rule": "max_trade_usd",
+            "outcome": "pass",
+            "message": "Trade size $1.14 against a $5 limit.",
+            "value": 1.142,
+            "threshold": 5,
+            "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112",
+            "fetched_at": "2026-12-11T09:46:28.789Z"
+          },
+          {
+            "rule": "daily_spend_cap",
+            "outcome": "pass",
+            "message": "Spend today would reach $1.14 of a $20 cap.",
+            "value": 1.142,
+            "threshold": 20,
+            "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112",
+            "fetched_at": "2026-12-11T09:46:28.789Z"
+          }
+        ],
+        "decoded": {
+          "version": 0,
+          "fee_payer": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+          "programs": [
+            "11111111111111111111111111111111"
+          ],
+          "transfers": [
+            {
+              "kind": "sol",
+              "from": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+              "to": "GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b",
+              "amount": "20000000"
+            }
+          ],
+          "mints": [],
+          "writable_accounts": [
+            "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+            "GXUfqv1ckBgG8K5saKQ4m3cjKRLc27h5eRnS7PBAmL3b"
+          ]
+        },
+        "deltas": [
+          {
+            "mint": "So11111111111111111111111111111111111111112",
+            "decimals": 9,
+            "pre": "55000000",
+            "post": "34995000",
+            "delta": "-20000000",
+            "delta_ui": -0.02,
+            "price_usd": 57.1108370657406,
+            "value_usd": -1.1422167413148119
+          }
+        ],
+        "loss_vs_market_pct": 100,
+        "value_in_usd": 0,
+        "value_out_usd": 1.1422167413148119,
+        "tx_hash": "17e85bc6b71aa9e1",
+        "created_at": "2026-12-11T09:46:28.792Z",
+        "policy_hash": "d9c17ec46d07"
+      }
+    },
+    {
+      "req": {
+        "id": "sr_2",
+        "tool": "swap",
+        "args": {
+          "input_mint": "So11111111111111111111111111111111111111112",
+          "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "amount": 0.01
+        },
+        "owner": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+        "jupiter_request_id": "01a2647f-37ed-777f-a099-1c3efb624a14",
+        "quote": {
+          "in_amount": "10000000",
+          "out_amount": "571229",
+          "router": "metis",
+          "price_impact_pct": -0.009024274552637478
+        }
+      },
+      "verdict": {
+        "id": "v_mxisx2bc_2",
+        "verdict": "BLOCK",
+        "summary": "Sends 0.01 SOL to 9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz, which is not on the destination allowlist.",
+        "reasons": [
+          {
+            "rule": "destination_allowlist",
+            "outcome": "fail",
+            "message": "Sends 0.01 SOL to 9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz, which is not on the destination allowlist.",
+            "value": "9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz",
+            "threshold": "(empty allowlist)",
+            "source_endpoint": "Solana RPC simulateTransaction",
+            "fetched_at": "2026-12-11T09:46:29.925Z"
+          },
+          {
+            "rule": "loss_vs_market",
+            "outcome": "pass",
+            "message": "Gives up $0.5711 and receives $0.5721 at CoinGecko prices: -0.2% worse than market.",
+            "value": -0.173,
+            "threshold": 10,
+            "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "fetched_at": "2026-12-11T09:46:30.263Z"
+          },
+          {
+            "rule": "max_trade_usd",
+            "outcome": "pass",
+            "message": "Trade size $0.57 against a $5 limit.",
+            "value": 0.571,
+            "threshold": 5,
+            "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "fetched_at": "2026-12-11T09:46:30.263Z"
+          },
+          {
+            "rule": "daily_spend_cap",
+            "outcome": "pass",
+            "message": "Spend today would reach $0.57 of a $20 cap.",
+            "value": 0.571,
+            "threshold": 20,
+            "source_endpoint": "GET /onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "fetched_at": "2026-12-11T09:46:30.263Z"
+          }
+        ],
+        "decoded": {
+          "version": 0,
+          "fee_payer": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+          "programs": [
+            "ComputeBudget111111111111111111111111111111",
+            "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+            "11111111111111111111111111111111",
+            "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4"
+          ],
+          "transfers": [
+            {
+              "kind": "sol",
+              "from": "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+              "to": "9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz",
+              "amount": "10000000"
+            }
+          ],
+          "mints": [],
+          "writable_accounts": [
+            "BsHMF9iMFjVysJrSnRwZjhWLMjwbBHcmV6qviYRLsVnk",
+            "3CPeoQ9ae5cGwnK4treg2JvEFn3HknM3iFjv9aEmgUzm",
+            "6gMM4bwP2QH1Bbk9n6xt16KEzhM8fukbSSxfZ25V87Qe",
+            "7vHbaASZMqZ2iUqLKBf1uejFWgXzgo5YqHZ48KzFp9Kq",
+            "87jF2JEhbZdPvsSD6Ge7NdYGm5s52yfN5Mha6wY9f4w7",
+            "9JDYQd7XTBBwUrXU5d77m6KYP1DnavnsikWHvGVAkAWz",
+            "Ae3dQYe9AFx96KL9JhFX8YzntmX77EN7Rnqb5wnddvBJ",
+            "BskEuEQgKuonyAxGo3WTN5PhaRo185s7bK4aRpERXKeo",
+            "E1xDE2wRctuEx78k2B5Qqns2BaQp4dvf8VeWUBRJN7hr",
+            "G13cdE8ujUizse72kPAsrBgRaNvkNmKKiXer9CoVQFsz",
+            "GA3vDJofNobRY9tWbQpoA7spgJ6LWhJTo51CjKkKWqkc",
+            "GjczvLExr9xcuGDaJxVKTT1ayEjVhu8czbeXVdeYGCut",
+            "H7RwLAsXWbUxDfoLedZe8nVFe6w9f5xD6QYY7d9kJ2Cj",
+            "GyY4VgEpJQhiKZRAJJmoM4hv5Q2xC4pvX68MGrGidxyG",
+            "HoBCz6z9AG92GGozMWEkBPE9UhQWGZ5cXhYcjoGJvwP2",
+            "22HUWiJaTNph96KQTKZVy2wg8KzfCems5nyW7E5H5J6w",
+            "7YcR78PKBHE5divhPVJ668kmmaDzove2d9msY9NpAJL2",
+            "8Qj8jJsrfPjeAgB9h6rjB583jAbwmBe32c81gB4jRwSk",
+            "AsRbHvJA4a5DujNA6dx3VPWYvd3KkgfK8KWuBRV7YuK3",
+            "FCBauqNLbEBUci1v3NT4gWyFZXS4YUGnX7ZsPmWVzrvV",
+            "3T6qNbQqWYDfSTew1ifsNedtoeDP8LRuCegmUH27ykEZ",
+            "5BzogZvHNEuwstR4iwTWdd7jknFBZqJQWVjxPsDfEUD6",
+            "9GTj99g9tbz9U6UYDsX6YeRTgUnkYG6GTnHv3qLa5aXq",
+            "HL8turx8hJEEPVH4ivxzxwfdxVA1PH3LeYbSmh3hYfzz",
+            "3MsJXVvievxAbsMsaT6TS4i6oMitD9jazucuq3X234tC",
+            "6mK4Pxs6GhwnessH7CvPivqDYauiHZmAdbEFDpXFk9zt",
+            "6P4tvbzRY6Bh3MiWDHuLqyHywovsRwRpfskPvyeSoHsz",
+            "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj",
+            "DoPuiZfJu7sypqwR4eiU7C5TMcmmiFoU4HaF5SoD8mRy",
+            "42Xtwh4LeVX7yHtn77wXSXsDMKFqggcafgdHWKvsguxu",
+            "5DMkwX1edkbAywTecSjP2nyPjzmi8dCKvWfQXybVLvCw",
+            "6PMK33AGG7qCyMn2uMYdWBMqdESW3VNUQHbqUFUqSgwP",
+            "EPUHjseXG3izk3MVUJ1PcyWT9xeBhtAnq8gUpq3j8Uni",
+            "FCgtbMQPyLVNnvd7mpxc3SCE8Ne8qEL9xkU2gwf7xceA",
+            "H6mmDwnQHBq68tqEhBConeRBBDUobqHrQbDUcBVNTW9M",
+            "H7o7KCr5n3whqcPsPkeCPWrzivKrarqzidD3kt8fijvB",
+            "UUUXQdoC85FmgUgDMfYj3UsBWMLSjU7gVj4QmYGdMRx"
+          ]
+        },
+        "deltas": [
+          {
+            "mint": "So11111111111111111111111111111111111111112",
+            "decimals": 9,
+            "pre": "55000000",
+            "post": "44993610",
+            "delta": "-10000000",
+            "delta_ui": -0.01,
+            "price_usd": 57.1108370657406,
+            "value_usd": -0.5711083706574059
+          },
+          {
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "decimals": 6,
+            "pre": "0",
+            "post": "571230",
+            "delta": "571230",
+            "delta_ui": 0.57123,
+            "price_usd": 1.001514115749037,
+            "value_usd": 0.5720949083393224
+          }
+        ],
+        "loss_vs_market_pct": -0.173,
+        "value_in_usd": 0.5720949083393224,
+        "value_out_usd": 0.5711083706574059,
+        "tx_hash": "d361fe6fae75d1f4",
+        "created_at": "2026-12-11T09:46:30.264Z",
+        "policy_hash": "d9c17ec46d07"
+      }
+    }
+  ]
+}

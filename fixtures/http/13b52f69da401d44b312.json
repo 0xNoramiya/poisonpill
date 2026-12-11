@@ -1,0 +1,44 @@
+{
+ "key": "/simple/token_price/solana?contract_addresses=NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump,GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH,Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump,6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx&include_24hr_change=true&include_24hr_vol=true&include_last_updated_at=true&include_market_cap=true&vs_currencies=usd",
+ "path": "/simple/token_price/solana",
+ "query": {
+  "contract_addresses": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump,GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH,Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump,6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+  "vs_currencies": "usd",
+  "include_market_cap": "true",
+  "include_24hr_vol": "true",
+  "include_24hr_change": "true",
+  "include_last_updated_at": "true"
+ },
+ "status": 200,
+ "body": {
+  "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": {
+   "usd": 0.018371,
+   "usd_market_cap": 17700154.44117313,
+   "usd_24h_vol": 787479.2322190204,
+   "usd_24h_change": -6.716220878049077,
+   "last_updated_at": 1796983256
+  },
+  "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": {
+   "usd": 0.00491711,
+   "usd_market_cap": 4321675.316710697,
+   "usd_24h_vol": 1911288.6631269937,
+   "usd_24h_change": 24.335914604189153,
+   "last_updated_at": 1796983256
+  },
+  "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
+   "usd": 0.00086947,
+   "usd_market_cap": 869204.1584982103,
+   "usd_24h_vol": 2289039.461254837,
+   "usd_24h_change": 111.39421991368452,
+   "last_updated_at": 1796983256
+  },
+  "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
+   "usd": 0.050672,
+   "usd_market_cap": 38387158.34785669,
+   "usd_24h_vol": 3507955.814390871,
+   "usd_24h_change": -17.342094426377415,
+   "last_updated_at": 1796983256
+  }
+ },
+ "fetched_at": "2026-12-11T10:01:22.172Z"
+}

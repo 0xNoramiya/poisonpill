@@ -1,0 +1,19 @@
+{
+ "key": "/onchain/networks/solana/tokens/3umGymPypeSsngPoixBKbz58FbguVWh4oCCECnpvPfMv/top_holders?holders=5",
+ "path": "/onchain/networks/solana/tokens/3umGymPypeSsngPoixBKbz58FbguVWh4oCCECnpvPfMv/top_holders",
+ "query": {
+  "holders": "5"
+ },
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_3umGymPypeSsngPoixBKbz58FbguVWh4oCCECnpvPfMv",
+   "type": "top_holder",
+   "attributes": {
+    "last_updated_at": "2026-12-11T10:44:24.406Z",
+    "holders": []
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T11:02:04.573Z"
+}

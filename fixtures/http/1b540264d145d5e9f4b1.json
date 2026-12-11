@@ -1,0 +1,158 @@
+{
+ "key": "/onchain/networks/solana/pools/GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1/info?include=pool",
+ "path": "/onchain/networks/solana/pools/GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1/info",
+ "query": {
+  "include": "pool"
+ },
+ "status": 200,
+ "body": {
+  "data": [
+   {
+    "id": "solana_BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
+    "type": "token",
+    "attributes": {
+     "address": "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
+     "name": "Quantiss",
+     "symbol": "QNTS",
+     "decimals": 6,
+     "image_url": "https://assets.geckoterminal.com/a8l3vvkudon1jm8h5bz5agc0va38",
+     "image": {
+      "thumb": "https://assets.geckoterminal.com/s9ccjekqgflg4jwo820z0310r274",
+      "small": "https://assets.geckoterminal.com/t6qlq76tr487kub121q2av3pnqly",
+      "large": "https://assets.geckoterminal.com/a8l3vvkudon1jm8h5bz5agc0va38"
+     },
+     "banner_image_url": null,
+     "coingecko_coin_id": null,
+     "websites": [],
+     "discord_url": null,
+     "farcaster_url": null,
+     "zora_url": null,
+     "telegram_handle": null,
+     "twitter_handle": "shytoshikusama",
+     "description": "Quantiss is a \"defensive meme\" based on the upcoming Quantiss blockchain that has Post-quantum security on day one. Stay safe frens and ignore all copies.",
+     "gt_score": 59.324675324675326,
+     "gt_score_details": {
+      "pool": 54.286,
+      "transaction": 64,
+      "creation": 0,
+      "info": 40,
+      "holders": 65
+     },
+     "gt_verified": false,
+     "categories": [
+      "Pump Fun"
+     ],
+     "gt_category_ids": [
+      "pump-fun"
+     ],
+     "holders": {
+      "count": 635,
+      "distribution_percentage": {
+       "top_10": "90.1703",
+       "11_20": "2.3578",
+       "21_40": "2.665",
+       "rest": "4.8069"
+      },
+      "last_updated": "2026-12-11T10:57:07Z"
+     },
+     "mint_authority": "no",
+     "freeze_authority": "no",
+     "is_honeypot": "unknown",
+     "is_nsfw": false,
+     "developer_address": "3NEouasZ4kYpRgqQva3jL65wBkn1RDBpR3LTDBWAnQMf",
+     "developer_holding_percentage": "5.06",
+     "launchpad_details": {
+      "graduation_percentage": 100,
+      "completed": true,
+      "completed_at": "2026-12-09T21:04:14.000Z",
+      "migrated_destination_pool_address": "GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1"
+     }
+    },
+    "relationships": {
+     "pool": {
+      "data": {
+       "id": "solana_GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1",
+       "type": "pool"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_So11111111111111111111111111111111111111112",
+    "type": "token",
+    "attributes": {
+     "address": "So11111111111111111111111111111111111111112",
+     "name": "Wrapped SOL",
+     "symbol": "SOL",
+     "decimals": 9,
+     "image_url": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+     "image": {
+      "thumb": "https://coin-images.coingecko.com/coins/images/21629/thumb/solana.jpg?1696520989",
+      "small": "https://coin-images.coingecko.com/coins/images/21629/small/solana.jpg?1696520989",
+      "large": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989"
+     },
+     "banner_image_url": null,
+     "coingecko_coin_id": "wrapped-solana",
+     "websites": [
+      "https://solana.com"
+     ],
+     "discord_url": "https://discordapp.com/invite/pquxPsq",
+     "farcaster_url": null,
+     "zora_url": null,
+     "telegram_handle": null,
+     "twitter_handle": "solana",
+     "description": "",
+     "gt_score": 78.18181818181819,
+     "gt_score_details": {
+      "pool": 54.286,
+      "transaction": 100,
+      "creation": 0,
+      "info": 100,
+      "holders": 87.5
+     },
+     "gt_verified": true,
+     "categories": [],
+     "gt_category_ids": [],
+     "holders": {
+      "count": 3919740,
+      "distribution_percentage": {
+       "top_10": "59.5107",
+       "11_20": "4.732",
+       "21_40": "3.8088",
+       "rest": "31.9485"
+      },
+      "last_updated": "2026-12-11T10:44:46Z"
+     },
+     "mint_authority": "no",
+     "freeze_authority": "no",
+     "is_honeypot": "unknown",
+     "is_nsfw": false,
+     "developer_address": null,
+     "developer_holding_percentage": null
+    },
+    "relationships": {
+     "pool": {
+      "data": {
+       "id": "solana_GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1",
+       "type": "pool"
+      }
+     }
+    }
+   }
+  ],
+  "included": [
+   {
+    "id": "solana_GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1",
+    "type": "pool",
+    "attributes": {
+     "base_token_address": "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
+     "quote_token_address": "So11111111111111111111111111111111111111112",
+     "sentiment_vote_positive_percentage": 100,
+     "sentiment_vote_negative_percentage": 0,
+     "community_sus_report": 0
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-11T11:00:09.134Z"
+}

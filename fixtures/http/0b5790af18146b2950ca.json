@@ -1,0 +1,48 @@
+{
+ "key": "/onchain/networks/solana/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+ "path": "/onchain/networks/solana/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "type": "token",
+   "attributes": {
+    "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+    "name": "USELESS COIN",
+    "symbol": "USELESS",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png?1755203747",
+    "coingecko_coin_id": "useless-3",
+    "total_supply": "999076725267245.0",
+    "normalized_total_supply": "999076725.267245",
+    "price_usd": "0.07399117653",
+    "fdv_usd": "73922862.3502882",
+    "total_reserve_in_usd": "2015850.38847051930301650768053753571536313378077738422225343207630437525156",
+    "volume_usd": {
+     "h24": "706404.220035881"
+    },
+    "market_cap_usd": "73986763.8497226"
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+       "type": "pool"
+      },
+      {
+       "id": "solana_HsQGWEh3ib6w59rBh5n1jXmi8VXFBqKEjxozL6PGfcgb",
+       "type": "pool"
+      },
+      {
+       "id": "solana_8ztFxjFPfVUtEf4SLSapcFj8GW2dxyUA9no2bLPq7H7V",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:16.790Z"
+}

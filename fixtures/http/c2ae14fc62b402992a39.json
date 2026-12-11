@@ -1,0 +1,65 @@
+{
+ "key": "/onchain/networks/solana/pools/223qk6dRvS3Y2hjT7tNEWAcWjCZ5X2PBuVVqEu6fD8XA/ohlcv/hour?limit=12",
+ "path": "/onchain/networks/solana/pools/223qk6dRvS3Y2hjT7tNEWAcWjCZ5X2PBuVVqEu6fD8XA/ohlcv/hour",
+ "query": {
+  "limit": "12"
+ },
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "c3199eb2-5548-42d8-a2e7-eaa2aee64ef5",
+   "type": "ohlcv_request_response",
+   "attributes": {
+    "ohlcv_list": [
+     [
+      1796986800,
+      0.00009325903856950316,
+      0.00009377904922137017,
+      0.00009299295334594369,
+      0.00009299295334594369,
+      5272.528289453608
+     ],
+     [
+      1796983200,
+      0.00007510339599171674,
+      0.00009380124617632376,
+      0.00007468225088722292,
+      0.00009325903856950316,
+      6153865.5185714895
+     ],
+     [
+      1796979600,
+      0.00005558673086578346,
+      0.00007552772328614297,
+      0.000054798412971506736,
+      0.00007510339599171674,
+      7361372.016892149
+     ],
+     [
+      1796976000,
+      0.00005335800158207042,
+      0.00005590364207264526,
+      0.00003821698861567633,
+      0.00005558673086578346,
+      155073.2286427115
+     ]
+    ]
+   }
+  },
+  "meta": {
+   "base": {
+    "name": "パンチ",
+    "symbol": "Punch",
+    "coingecko_coin_id": null,
+    "address": "CfoqpH3ntZCk8kteJnzW85UcqsjJRgmdLHPxJLNSwntM"
+   },
+   "quote": {
+    "name": "Wrapped SOL",
+    "symbol": "SOL",
+    "coingecko_coin_id": "wrapped-solana",
+    "address": "So11111111111111111111111111111111111111112"
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T11:01:32.290Z"
+}

@@ -1,0 +1,18 @@
+{
+ "key": "/onchain/simple/networks/solana/token_price/CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+ "path": "/onchain/simple/networks/solana/token_price/CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "00e4f5b2-7e85-4d45-8982-893ce131ea54",
+   "type": "simple_token_price",
+   "attributes": {
+    "token_prices": {
+     "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": "0.99756313647787461141555959060554359641662632"
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:15.760Z"
+}

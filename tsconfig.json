@@ -1,0 +1,4 @@
+{
+  "extends": "./tsconfig.base.json",
+  "include": ["packages/*/src/**/*.ts", "apps/patient-zero/src/**/*.ts", "apps/lab/src/**/*.ts", "scripts/**/*.ts", "packages/*/test/**/*.ts"]
+}

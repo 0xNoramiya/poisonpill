@@ -1,0 +1,66 @@
+{
+ "key": "/onchain/networks/solana/tokens/CY4tw3WwwGYjytKhH5279o6pW2STh5GNLTNd8XsLpump/info",
+ "path": "/onchain/networks/solana/tokens/CY4tw3WwwGYjytKhH5279o6pW2STh5GNLTNd8XsLpump/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_CY4tw3WwwGYjytKhH5279o6pW2STh5GNLTNd8XsLpump",
+   "type": "token",
+   "attributes": {
+    "address": "CY4tw3WwwGYjytKhH5279o6pW2STh5GNLTNd8XsLpump",
+    "name": "Jail Ichikawa City Zoo",
+    "symbol": "ICHIKAWA",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/u78j7ug41qo7czuq9sfetkw88kok",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/r1biehx3dwkt1ne79rs3hsynmh31",
+     "small": "https://assets.geckoterminal.com/do6qo1fsgtr8yt5f89bs46an98hc",
+     "large": "https://assets.geckoterminal.com/u78j7ug41qo7czuq9sfetkw88kok"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "saam0nchain/status/2131309869894709444",
+    "description": "Deployed using https://j7tracker.io",
+    "gt_score": null,
+    "gt_score_details": {
+     "pool": 0,
+     "transaction": 0,
+     "creation": 0,
+     "info": 0,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T09:10:56Z"
+    },
+    "mint_authority": null,
+    "freeze_authority": null,
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "273NmL7ex5z1h6ByVFQaixdkrhzARfrAwUchmfoPcYqv",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 3.53,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:11:07.635Z"
+}

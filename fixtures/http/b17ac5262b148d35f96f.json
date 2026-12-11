@@ -1,0 +1,98 @@
+{
+ "key": "/onchain/networks/solana/tokens/6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump/top_holders",
+ "path": "/onchain/networks/solana/tokens/6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump/top_holders",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+   "type": "top_holder",
+   "attributes": {
+    "last_updated_at": "2026-12-11T09:09:23.248Z",
+    "holders": [
+     {
+      "rank": 1,
+      "address": "FfayUPUnVuvRbKv6aA5yMWJ3y39xmAj4dNQvwpovnZci",
+      "label": null,
+      "amount": "49751243.781095",
+      "percentage": "5.3843",
+      "value": "62386.57"
+     },
+     {
+      "rank": 2,
+      "address": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
+      "label": "LP",
+      "amount": "30955705.046414",
+      "percentage": "3.3502",
+      "value": "38817.53"
+     },
+     {
+      "rank": 3,
+      "address": "Gjr3HUQ9YdaiCxPWGcA4X69g5RS7s1DV1HwGtJFsdHap",
+      "label": null,
+      "amount": "23707638.104566",
+      "percentage": "2.5657",
+      "value": "29728.67"
+     },
+     {
+      "rank": 4,
+      "address": "B63jdZYhrD3LJpzZ3GzgC34YE7TtemfBgQT5cVcNTP4g",
+      "label": null,
+      "amount": "20824114.684588",
+      "percentage": "2.2537",
+      "value": "26112.82"
+     },
+     {
+      "rank": 5,
+      "address": "7DLX74dTchQ4igQbvSyfDfVM1kMfx8aHXShWEdZQRQS5",
+      "label": null,
+      "amount": "20081652.910487",
+      "percentage": "2.1733",
+      "value": "25181.79"
+     },
+     {
+      "rank": 6,
+      "address": "46pEMbcvhaDhGfCrffh8aCxgHpFvfbR3QTH8CickEC9q",
+      "label": null,
+      "amount": "19002592.320749",
+      "percentage": "2.0565",
+      "value": "23828.68"
+     },
+     {
+      "rank": 7,
+      "address": "GNK5wwYHzBUUpJPzPbZJ8owZVgEy6pmtfkd2QwM27PG6",
+      "label": null,
+      "amount": "18822392.677484",
+      "percentage": "2.037",
+      "value": "23602.72"
+     },
+     {
+      "rank": 8,
+      "address": "Ah1DsTUeF7R3emktYxe9WeFQFTW1B1vJpmkt6MrHraHZ",
+      "label": null,
+      "amount": "18079436.617157",
+      "percentage": "1.9566",
+      "value": "22671.07"
+     },
+     {
+      "rank": 9,
+      "address": "5D4nTsG2EtLNQnfktuqTa7NAAyNBNYPr3K4Yy1RQ52Vk",
+      "label": null,
+      "amount": "17973155.778651",
+      "percentage": "1.9451",
+      "value": "22537.8"
+     },
+     {
+      "rank": 10,
+      "address": "3ysbi5yraecE3Sc6LHDBK8vvJYvYRMHBu7FXUNa4n5pg",
+      "label": null,
+      "amount": "17185910.67829",
+      "percentage": "1.8599",
+      "value": "21550.62"
+     }
+    ]
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:13.572Z"
+}

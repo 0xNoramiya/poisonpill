@@ -1,0 +1,48 @@
+{
+ "key": "/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+ "path": "/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "type": "token",
+   "attributes": {
+    "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "name": "USD Coin",
+    "symbol": "USDC",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+    "coingecko_coin_id": "usd-coin",
+    "total_supply": "8325842057718682.0",
+    "normalized_total_supply": "8325842057.71868",
+    "price_usd": "0.9974601065",
+    "fdv_usd": "8304695305.67574",
+    "total_reserve_in_usd": "287172184.224744734762514121118430827358042550410461867949675543450827049282503765155608660946258437733813797084",
+    "volume_usd": {
+     "h24": "536221596.63989"
+    },
+    "market_cap_usd": "69464299319.593"
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_BY8ArQQLMm1cJgwmx9to5JNNWX9vRWpQpowbqDZxTeGa",
+       "type": "pool"
+      },
+      {
+       "id": "solana_9boM6nuEuyE7XU6rEFihLek4C3SdCDH7B7o2e5vR9B1z",
+       "type": "pool"
+      },
+      {
+       "id": "solana_FKf9idvALq9JUERae8KFwpckCukUB8epqqe1SpThsWYy",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:31.687Z"
+}

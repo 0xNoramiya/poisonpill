@@ -1,0 +1,22 @@
+[project]
+name = "poison-pill"
+version = "0.0.2"
+description = "Name reservation. Poison Pill, an immune system for Solana trading agents, ships on npm."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+keywords = ["solana", "ai-agents", "prompt-injection", "coingecko", "mcp"]
+classifiers = ["Development Status :: 1 - Planning"]
+
+[project.urls]
+"npm: @poisonpill/sak-plugin" = "https://www.npmjs.com/package/@poisonpill/sak-plugin"
+"npm: @poisonpill/quarantine" = "https://www.npmjs.com/package/@poisonpill/quarantine"
+"npm: @poisonpill/guard" = "https://www.npmjs.com/package/@poisonpill/guard"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/poison_pill"]

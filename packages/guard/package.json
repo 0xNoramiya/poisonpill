@@ -1,0 +1,55 @@
+{
+  "name": "@poisonpill/guard",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Checks a Solana transaction before an agent signs it: simulates it, prices it with CoinGecko, and returns ALLOW, BLOCK or ESCALATE with sourced reasons.",
+  "keywords": [
+    "solana",
+    "coingecko",
+    "mcp",
+    "ai-agents",
+    "transaction-simulation",
+    "security"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup"
+  },
+  "publishConfig": {
+    "access": "public",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      }
+    },
+    "bin": {
+      "poison-pill-guard": "./dist/mcp.js"
+    }
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.99.0",
+    "bs58": "^6.0.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@poisonpill/core": "workspace:*"
+  }
+}

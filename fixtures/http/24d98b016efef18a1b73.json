@@ -1,0 +1,67 @@
+{
+ "key": "/onchain/networks/solana/tokens/GpXdzX7wx53cpEHXCjicWFJLbrTFQReYhh4VaLtWo16d/info",
+ "path": "/onchain/networks/solana/tokens/GpXdzX7wx53cpEHXCjicWFJLbrTFQReYhh4VaLtWo16d/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_GpXdzX7wx53cpEHXCjicWFJLbrTFQReYhh4VaLtWo16d",
+   "type": "token",
+   "attributes": {
+    "address": "GpXdzX7wx53cpEHXCjicWFJLbrTFQReYhh4VaLtWo16d",
+    "name": "mafia",
+    "symbol": "mafia cat",
+    "decimals": 9,
+    "image_url": null,
+    "image": {
+     "thumb": null,
+     "small": null,
+     "large": null
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": "mafiacatsolana",
+    "twitter_handle": "mafiacatsolana",
+    "description": "the mf mafia cat on solana. will turn solana up side down.",
+    "gt_score": 0,
+    "gt_score_details": {
+     "pool": 0,
+     "transaction": 0,
+     "creation": 0,
+     "info": 0,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [],
+    "gt_category_ids": [],
+    "holders": {
+     "count": 130,
+     "distribution_percentage": {
+      "top_10": "99.8127",
+      "11_20": "0.1203",
+      "21_40": "0.0396",
+      "rest": "0.0274"
+     },
+     "last_updated": "2026-12-11T09:10:04Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": null,
+    "developer_holding_percentage": null,
+    "launchpad_details": {
+     "graduation_percentage": null,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:11:12.742Z"
+}

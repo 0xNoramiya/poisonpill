@@ -1,0 +1,64 @@
+{
+ "key": "/onchain/networks/solana/tokens/KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS/info",
+ "path": "/onchain/networks/solana/tokens/KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+   "type": "token",
+   "attributes": {
+    "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+    "name": "Kamino",
+    "symbol": "KMNO",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png?1767944671",
+    "image": {
+     "thumb": "https://coin-images.coingecko.com/coins/images/35801/thumb/Kamino_200x200.png?1767944671",
+     "small": "https://coin-images.coingecko.com/coins/images/35801/small/Kamino_200x200.png?1767944671",
+     "large": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png?1767944671"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": "kamino",
+    "websites": [
+     "https://kamino.com",
+     "https://kamino.com/build"
+    ],
+    "discord_url": "https://discord.com/invite/kamino",
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": "+DVzNEEQqiSRjODg0",
+    "twitter_handle": "Kamino",
+    "description": "Kamino Finance was originally created to offer users the easiest possible way of providing liquidity and earning yield on-chain.\n\nThe protocol's one-click, auto-compounding concentrated liquidity strategies quickly became the most popular LP products on Solana, and laid the foundation for what Kamino is now.\n\nToday, Kamino is a first-of-its-kind DeFi protocol that unifies Lending, Liquidity, and Leverage into a single, secure DeFi product suite.",
+    "gt_score": 87.01298701298701,
+    "gt_score_details": {
+     "pool": 85.714,
+     "transaction": 100,
+     "creation": 100,
+     "info": 100,
+     "holders": 81.25
+    },
+    "gt_verified": true,
+    "categories": [],
+    "gt_category_ids": [],
+    "holders": {
+     "count": 55741,
+     "distribution_percentage": {
+      "top_10": "52.3907",
+      "11_20": "10.9232",
+      "21_40": "11.4357",
+      "rest": "25.2504"
+     },
+     "last_updated": "2026-12-11T10:07:12Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": null,
+    "developer_holding_percentage": null
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T10:07:16.065Z"
+}

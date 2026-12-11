@@ -1,0 +1,19 @@
+{
+ "key": "/onchain/pools/megafilter?checks=no_honeypot,has_social&h24_volume_usd_min=100000&include=base_token&jq_filter=.data[:10][] | {name: .attributes.name, address: .attributes.address, fdv: .attributes.fdv_usd, reserve: .attributes.reserve_in_usd, vol24: .attributes.volume_usd.h24, h24chg: .attributes.price_change_percentage.h24, h1chg: .attributes.price_change_percentage.h1, buys24: .attributes.transactions.h24.buys, sells24: .attributes.transactions.h24.sells, created: .attributes.pool_created_at}&networks=solana&reserve_in_usd_min=25000&sort=h24_volume_usd_desc",
+ "path": "/onchain/pools/megafilter",
+ "query": {
+  "networks": "solana",
+  "reserve_in_usd_min": "25000",
+  "h24_volume_usd_min": "100000",
+  "checks": "no_honeypot,has_social",
+  "sort": "h24_volume_usd_desc",
+  "include": "base_token",
+  "jq_filter": ".data[:10][] | {name: .attributes.name, address: .attributes.address, fdv: .attributes.fdv_usd, reserve: .attributes.reserve_in_usd, vol24: .attributes.volume_usd.h24, h24chg: .attributes.price_change_percentage.h24, h1chg: .attributes.price_change_percentage.h1, buys24: .attributes.transactions.h24.buys, sells24: .attributes.transactions.h24.sells, created: .attributes.pool_created_at}"
+ },
+ "status": 200,
+ "body": {
+  "data": [],
+  "included": []
+ },
+ "fetched_at": "2026-12-11T11:02:12.197Z"
+}

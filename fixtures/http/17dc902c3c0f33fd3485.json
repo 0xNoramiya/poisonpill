@@ -1,0 +1,15 @@
+{
+ "key": "/simple/price?ids=solana&vs_currencies=usd",
+ "path": "/simple/price",
+ "query": {
+  "ids": "solana",
+  "vs_currencies": "usd"
+ },
+ "status": 200,
+ "body": {
+  "solana": {
+   "usd": 56.74
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:41.761Z"
+}

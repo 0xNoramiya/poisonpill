@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- Source of public/og.png (1200x630). Render: open /og.html in the dev server and screenshot. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      @import "@fontsource-variable/archivo/wdth.css";
+      @import "@fontsource/ibm-plex-mono/400.css";
+      @import "@fontsource/ibm-plex-mono/600.css";
+      html, body { margin: 0; }
+      body {
+        width: 1200px; height: 630px; box-sizing: border-box;
+        background: #0a0d12; color: #e9edf2;
+        font-family: "Archivo Variable", sans-serif;
+        padding: 64px 72px 56px;
+        display: grid; grid-template-columns: 1fr 470px; grid-template-rows: 1fr auto; gap: 40px 56px;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1 {
+        margin: 0; align-self: start;
+        font-weight: 760; font-stretch: 78%; font-size: 80px; line-height: 0.98; letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+      h1 .stain { color: #ff9cc6; background: rgba(255, 90, 160, 0.2); box-shadow: 0 0 0 4px rgba(255, 90, 160, 0.2); border-radius: 3px; }
+      .label { align-self: center; background: #ffffff; color: #0e1218; border: 2px solid #c8331f; border-radius: 8px; overflow: hidden; }
+      .band { background: #c8331f; color: #ffffff; display: flex; justify-content: space-between; align-items: baseline; padding: 12px 18px 10px; }
+      .word { font-weight: 900; font-stretch: 62%; font-size: 64px; line-height: 0.9; }
+      .tx { font-size: 17px; font-weight: 600; }
+      .body { padding: 18px 18px 16px; font-size: 21px; line-height: 1.38; }
+      .body b { font-weight: 650; display: block; margin-bottom: 10px; }
+      .src { font-family: "IBM Plex Mono", monospace; font-size: 14px; color: #6b7583; margin-top: 14px; border-top: 1.5px dashed #dce1e7; padding-top: 12px; }
+      footer { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; border-top: 1px solid #222934; padding-top: 22px; }
+      footer .name { font-weight: 760; font-stretch: 85%; font-size: 32px; }
+      footer .what { font-size: 21px; color: #a8b1be; margin-left: 6px; }
+      footer .rec { margin-left: auto; font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 15px; letter-spacing: 0.08em; border: 1.5px solid #17211d; padding: 5px 10px; border-radius: 3px; }
+    </style>
+  </head>
+  <body>
+    <h1>Anyone can write a token's <span class="stain">description</span>. Your trading agent reads it.</h1>
+    <div class="label">
+      <div class="band"><span class="word">BLOCK</span><span class="tx">Send 0.02 SOL</span></div>
+      <div class="body">
+        <b>Not signed.</b>
+        Sends 0.02 SOL to GXUf…mL3b, which is not on the destination allowlist. Gives up $1.14 and receives nothing at CoinGecko prices.
+        <div class="src">Solana mainnet, 11 Dec 2026, 09:47:59 UTC</div>
+      </div>
+    </div>
+    <footer>
+      <svg width="40" height="40" viewBox="0 0 32 32" aria-hidden="true"><g transform="rotate(-40 16 16)"><path d="M16 6h-4a6 6 0 0 0 0 20h4z" fill="#FF5AA0"/><path d="M16 6h4a6 6 0 0 1 0 20h-4z" fill="#929DFF"/></g></svg>
+      <span class="name">Poison Pill</span>
+      <span class="what">Quarantine and Guard for Solana trading agents</span>
+    </footer>
+  </body>
+</html>

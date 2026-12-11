@@ -1,0 +1,60 @@
+{
+ "key": "/onchain/networks/solana/tokens/DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn/top_holders?holders=5",
+ "path": "/onchain/networks/solana/tokens/DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn/top_holders",
+ "query": {
+  "holders": "5"
+ },
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn",
+   "type": "top_holder",
+   "attributes": {
+    "last_updated_at": "2026-12-11T09:26:42.404Z",
+    "holders": [
+     {
+      "rank": 1,
+      "address": "ASrKL2w883y9oB4XWvhmFcEnQGXwV5WPjEvRe3D7SVBR",
+      "label": "LP",
+      "amount": "158633644.789599",
+      "percentage": "16.5851",
+      "value": "6253.64"
+     },
+     {
+      "rank": 2,
+      "address": "CAcEPhwBkEAY43Xfj2fuPiV7rn2VazSoqNUfiPYwanZJ",
+      "label": null,
+      "amount": "36799179.853065",
+      "percentage": "3.8473",
+      "value": "1450.69"
+     },
+     {
+      "rank": 3,
+      "address": "DULX3e6vt1ZpHq3AdCUBZLPZ1CrhApdNKcewMPxZQRXf",
+      "label": null,
+      "amount": "30945986.653397",
+      "percentage": "3.2354",
+      "value": "1219.95"
+     },
+     {
+      "rank": 4,
+      "address": "ocHNNr8swBD7RnJccnQc9dk7R9phaN6x3VjpfDfTvjp",
+      "label": null,
+      "amount": "25514488.288625",
+      "percentage": "2.6675",
+      "value": "1005.83"
+     },
+     {
+      "rank": 5,
+      "address": "9hVshY72iH5r1GWNiZtY8b6JFFJHRtQQ4h35t2Ema6td",
+      "label": null,
+      "amount": "25430933.341161",
+      "percentage": "2.6588",
+      "value": "1002.54"
+     }
+    ]
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:30:05.667Z"
+}

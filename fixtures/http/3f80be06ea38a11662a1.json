@@ -1,0 +1,145 @@
+{
+ "key": "/onchain/networks/solana/pools/ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG/info",
+ "path": "/onchain/networks/solana/pools/ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": [
+   {
+    "id": "solana_A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+    "type": "token",
+    "attributes": {
+     "address": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+     "name": "Quantum Pepe",
+     "symbol": "QEPE",
+     "decimals": 6,
+     "image_url": "https://coin-images.coingecko.com/coins/images/102180650/large/sw0fw9thlxak2tzzevt84bio2smz.?1796974878",
+     "image": {
+      "thumb": "https://coin-images.coingecko.com/coins/images/102180650/thumb/sw0fw9thlxak2tzzevt84bio2smz.?1796974878",
+      "small": "https://coin-images.coingecko.com/coins/images/102180650/small/sw0fw9thlxak2tzzevt84bio2smz.?1796974878",
+      "large": "https://coin-images.coingecko.com/coins/images/102180650/large/sw0fw9thlxak2tzzevt84bio2smz.?1796974878"
+     },
+     "banner_image_url": null,
+     "coingecko_coin_id": "quantum-pepe",
+     "websites": [
+      "https://x.com/i/communities/2028979264826048852"
+     ],
+     "discord_url": null,
+     "farcaster_url": null,
+     "zora_url": null,
+     "telegram_handle": null,
+     "twitter_handle": "Qepe_OnSol",
+     "description": "",
+     "gt_score": 53.51607142857142,
+     "gt_score_details": {
+      "pool": 37.143,
+      "transaction": 100,
+      "creation": 0,
+      "info": 100,
+      "holders": 72.5
+     },
+     "gt_verified": true,
+     "categories": [
+      "Pepe"
+     ],
+     "gt_category_ids": [
+      "pepe"
+     ],
+     "holders": {
+      "count": 4014,
+      "distribution_percentage": {
+       "top_10": "27.815",
+       "11_20": "9.1583",
+       "21_40": "9.8344",
+       "rest": "53.1923"
+      },
+      "last_updated": "2026-12-11T10:59:05Z"
+     },
+     "mint_authority": null,
+     "freeze_authority": null,
+     "is_honeypot": "unknown",
+     "is_nsfw": false,
+     "developer_address": "FZE77ZL6k7GhmBfwcxJSUkGAMKzCXiJ3RNcrbbRUPLJh",
+     "developer_holding_percentage": "0.0",
+     "launchpad_details": {
+      "graduation_percentage": 100,
+      "completed": true,
+      "completed_at": "2026-12-09T23:20:45.000Z",
+      "migrated_destination_pool_address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG"
+     }
+    },
+    "relationships": {
+     "pool": {
+      "data": {
+       "id": "solana_ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+       "type": "pool"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "type": "token",
+    "attributes": {
+     "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+     "name": "Wrapped BTC (Wormhole)",
+     "symbol": "WBTC",
+     "decimals": 8,
+     "image_url": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
+     "image": {
+      "thumb": "https://coin-images.coingecko.com/coins/images/23004/thumb/WBTC_wh_small.png?1696522299",
+      "small": "https://coin-images.coingecko.com/coins/images/23004/small/WBTC_wh_small.png?1696522299",
+      "large": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299"
+     },
+     "banner_image_url": null,
+     "coingecko_coin_id": "wrapped-btc-wormhole",
+     "websites": [
+      "https://wormholenetwork.com"
+     ],
+     "discord_url": "https://discord.com/invite/xsT8qrHAvV",
+     "farcaster_url": null,
+     "zora_url": null,
+     "telegram_handle": null,
+     "twitter_handle": "wormholecrypto",
+     "description": "",
+     "gt_score": 77.14285714285715,
+     "gt_score_details": {
+      "pool": 51.429,
+      "transaction": 100,
+      "creation": 0,
+      "info": 100,
+      "holders": 87.5
+     },
+     "gt_verified": true,
+     "categories": [],
+     "gt_category_ids": [],
+     "holders": {
+      "count": 221019,
+      "distribution_percentage": {
+       "top_10": "61.6738",
+       "11_20": "3.3203",
+       "21_40": "3.9984",
+       "rest": "31.0075"
+      },
+      "last_updated": "2026-12-11T10:58:17Z"
+     },
+     "mint_authority": "yes",
+     "freeze_authority": "no",
+     "is_honeypot": "unknown",
+     "is_nsfw": false,
+     "developer_address": "2Z9eW3nwa2GZUM1JzXdfBK1MN57RPA2PrhuTREEZ31VY",
+     "developer_holding_percentage": "0.0"
+    },
+    "relationships": {
+     "pool": {
+      "data": {
+       "id": "solana_ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+       "type": "pool"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-11T10:59:30.875Z"
+}

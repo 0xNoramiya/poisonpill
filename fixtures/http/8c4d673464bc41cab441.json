@@ -1,0 +1,66 @@
+{
+ "key": "/onchain/networks/solana/tokens/CT81ibocZMP3SVVa86b2JqcMEytLENudE59pec4Fpump/info",
+ "path": "/onchain/networks/solana/tokens/CT81ibocZMP3SVVa86b2JqcMEytLENudE59pec4Fpump/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_CT81ibocZMP3SVVa86b2JqcMEytLENudE59pec4Fpump",
+   "type": "token",
+   "attributes": {
+    "address": "CT81ibocZMP3SVVa86b2JqcMEytLENudE59pec4Fpump",
+    "name": "Moe",
+    "symbol": "Moe",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/jc0i8po3m2tpk2ayy3rdhgp7lu0s",
+    "image": {
+     "thumb": "https://assets.geckoterminal.com/7rsf8uq43rmxam427jgj8pr0j92k",
+     "small": "https://assets.geckoterminal.com/ssz29ern23m4gqc66znhjlh2ugc8",
+     "large": "https://assets.geckoterminal.com/jc0i8po3m2tpk2ayy3rdhgp7lu0s"
+    },
+    "banner_image_url": null,
+    "coingecko_coin_id": null,
+    "websites": [],
+    "discord_url": null,
+    "farcaster_url": null,
+    "zora_url": null,
+    "telegram_handle": null,
+    "twitter_handle": "YVemula5063/status/2131153744528384011",
+    "description": null,
+    "gt_score": null,
+    "gt_score_details": {
+     "pool": 0,
+     "transaction": 0,
+     "creation": 0,
+     "info": 0,
+     "holders": 0
+    },
+    "gt_verified": false,
+    "categories": [
+     "Pump Fun"
+    ],
+    "gt_category_ids": [
+     "pump-fun"
+    ],
+    "holders": {
+     "count": null,
+     "distribution_percentage": null,
+     "last_updated": "2026-12-11T09:10:33Z"
+    },
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "is_honeypot": "unknown",
+    "is_nsfw": false,
+    "developer_address": "9KDHBQrWvm4TubbVzkcNKe42HWZ8oFwZKTHNZNNXBRRJ",
+    "developer_holding_percentage": "0.0",
+    "launchpad_details": {
+     "graduation_percentage": 0,
+     "completed": false,
+     "completed_at": null,
+     "migrated_destination_pool_address": null
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:11:08.363Z"
+}

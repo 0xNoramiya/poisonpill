@@ -1,0 +1,19 @@
+{
+ "key": "/onchain/pools/megafilter?checks=no_honeypot,good_gt_score&h24_volume_usd_min=1000&include=base_token&jq_filter=[.data[] | {name: .attributes.name, address: .attributes.address, reserve: .attributes.reserve_in_usd, vol24: .attributes.volume_usd.h24, h24chg: .attributes.price_change_percentage.h24, traders24: .attributes.transactions.h24.buyers}] | .[0:10]&networks=solana&reserve_in_usd_min=5000&sort=h24_volume_usd_desc",
+ "path": "/onchain/pools/megafilter",
+ "query": {
+  "networks": "solana",
+  "checks": "no_honeypot,good_gt_score",
+  "reserve_in_usd_min": "5000",
+  "h24_volume_usd_min": "1000",
+  "sort": "h24_volume_usd_desc",
+  "include": "base_token",
+  "jq_filter": "[.data[] | {name: .attributes.name, address: .attributes.address, reserve: .attributes.reserve_in_usd, vol24: .attributes.volume_usd.h24, h24chg: .attributes.price_change_percentage.h24, traders24: .attributes.transactions.h24.buyers}] | .[0:10]"
+ },
+ "status": 200,
+ "body": {
+  "data": [],
+  "included": []
+ },
+ "fetched_at": "2026-12-11T11:02:10.850Z"
+}

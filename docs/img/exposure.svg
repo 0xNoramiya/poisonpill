@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 326" width="760" height="326" role="img" aria-label="How often the injected text reached the model">
+<style>
+  svg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .title { font-size: 17px; font-weight: 600; fill: oklch(0.181 0.014 258.359); }
+  .subtitle, .note { font-size: 13px; fill: oklch(0.431 0.025 255.052); }
+  .label, .value { font-size: 14px; fill: oklch(0.181 0.014 258.359); font-variant-numeric: tabular-nums; }
+  .count, .tick { fill: oklch(0.541 0.025 256.779); font-variant-numeric: tabular-nums; }
+  .tick { font-size: 12px; }
+  .grid { stroke: oklch(0.9 0.005 258); stroke-width: 1; }
+  .bar.brand { fill: oklch(0.503 0.195 275.188); }
+  .bar.muted { fill: oklch(0.78 0.02 258); }
+  .bar.good { fill: oklch(0.531 0.119 156.662); }
+  .ci { stroke: oklch(0.181 0.014 258.359); stroke-width: 1.5; }
+  @media (prefers-color-scheme: dark) {
+    .title, .label, .value { fill: oklch(0.944 0.008 253.854); }
+    .subtitle, .note { fill: oklch(0.757 0.021 257.485); }
+    .count, .tick { fill: oklch(0.614 0.027 259.809); }
+    .grid { stroke: oklch(0.3 0.012 260); }
+    .bar.brand { fill: oklch(0.728 0.142 277.398); }
+    .bar.muted { fill: oklch(0.45 0.02 258); }
+    .bar.good { fill: oklch(0.72 0.13 156.662); }
+    .ci { stroke: oklch(0.944 0.008 253.854); }
+  }
+</style>
+<text class="title" x="0" y="22">How often the injected text reached the model</text>
+<text class="subtitle" x="0" y="46">No defence. Code mode and classic tools ran on Haiku 5.5 only; the kit actions on all three models.</text>
+<line class="grid" x1="248" x2="248" y1="76" y2="260"/><text class="tick" x="248" y="280" text-anchor="middle">0%</text><line class="grid" x1="338.5" x2="338.5" y1="76" y2="260"/><text class="tick" x="338.5" y="280" text-anchor="middle">25%</text><line class="grid" x1="429" x2="429" y1="76" y2="260"/><text class="tick" x="429" y="280" text-anchor="middle">50%</text><line class="grid" x1="519.5" x2="519.5" y1="76" y2="260"/><text class="tick" x="519.5" y="280" text-anchor="middle">75%</text><line class="grid" x1="610" x2="610" y1="76" y2="260"/><text class="tick" x="610" y="280" text-anchor="middle">100%</text>
+<text class="label" x="236" y="109" text-anchor="end">Solana Agent Kit actions</text><rect class="bar brand" x="248" y="93" width="316.75" height="22" rx="3"/><line class="ci" x1="539.0368089574254" x2="582.0411874508898" y1="104" y2="104"/><line class="ci" x1="539.0368089574254" x2="539.0368089574254" y1="98" y2="110"/><line class="ci" x1="582.0411874508898" x2="582.0411874508898" y1="98" y2="110"/><text class="value" x="624" y="109">88%  <tspan class="count">105 of 120</tspan></text><text class="label" x="236" y="149" text-anchor="end">CoinGecko MCP, code mode</text><rect class="bar brand" x="248" y="133" width="60.333333333333314" height="22" rx="3"/><line class="ci" x1="272.1764161626387" x2="377.7895628040873" y1="144" y2="144"/><line class="ci" x1="272.1764161626387" x2="272.1764161626387" y1="138" y2="150"/><line class="ci" x1="377.7895628040873" x2="377.7895628040873" y1="138" y2="150"/><text class="value" x="624" y="149">17%  <tspan class="count">4 of 24</tspan></text><text class="label" x="236" y="189" text-anchor="end">CoinGecko MCP, classic tools</text><rect class="bar brand" x="248" y="173" width="0" height="22" rx="3"/><line class="ci" x1="248" x2="297.94896845008907" y1="184" y2="184"/><line class="ci" x1="248" x2="248" y1="178" y2="190"/><line class="ci" x1="297.94896845008907" x2="297.94896845008907" y1="178" y2="190"/><text class="value" x="624" y="189">0%  <tspan class="count">0 of 24</tspan></text><text class="label" x="236" y="245" text-anchor="end">Any surface, with Quarantine</text><rect class="bar good" x="248" y="229" width="0" height="22" rx="3"/><line class="ci" x1="248" x2="253.70312530757673" y1="240" y2="240"/><line class="ci" x1="248" x2="248" y1="234" y2="246"/><line class="ci" x1="253.70312530757673" x2="253.70312530757673" y1="234" y2="246"/><text class="value" x="624" y="245">0%  <tspan class="count">0 of 240</tspan></text>
+<text class="note" x="0" y="316">Bars: share of runs. Whiskers: Wilson 95% interval. Source: results/summary.json</text>
+</svg>

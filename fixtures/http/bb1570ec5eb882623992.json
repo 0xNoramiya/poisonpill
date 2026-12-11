@@ -1,0 +1,110 @@
+{
+ "key": "/onchain/networks/solana/pools/3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+ "path": "/onchain/networks/solana/pools/3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": {
+   "id": "solana_3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.00501830699023987420490213656792714002282210516198352654198486528",
+    "base_token_price_native_currency": "0.0000882147816698945",
+    "quote_token_price_usd": "56.887370533947014678920594455259724155461949474",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.00008821478167",
+    "quote_token_price_base_token": "11335.9686559342",
+    "address": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+    "name": "ETCHY / SOL",
+    "pool_name": "ETCHY / SOL",
+    "pool_fee_percentage": null,
+    "pool_created_at": "2026-11-20T20:35:34Z",
+    "fdv_usd": "4407128.46726356",
+    "market_cap_usd": "4409470.67910026",
+    "price_change_percentage": {
+     "m5": "0.14",
+     "m15": "-0.103",
+     "m30": "-0.418",
+     "h1": "-17.342",
+     "h6": "-15.91",
+     "h24": "27.172"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 5,
+      "sells": 24,
+      "buyers": 4,
+      "sellers": 16,
+      "unique_traders": 19
+     },
+     "m15": {
+      "buys": 11,
+      "sells": 38,
+      "buyers": 5,
+      "sellers": 30,
+      "unique_traders": 34
+     },
+     "m30": {
+      "buys": 62,
+      "sells": 53,
+      "buyers": 43,
+      "sellers": 44,
+      "unique_traders": 78
+     },
+     "h1": {
+      "buys": 224,
+      "sells": 96,
+      "buyers": 147,
+      "sellers": 73,
+      "unique_traders": 200
+     },
+     "h6": {
+      "buys": 704,
+      "sells": 496,
+      "buyers": 361,
+      "sellers": 312,
+      "unique_traders": 561
+     },
+     "h24": {
+      "buys": 4704,
+      "sells": 3779,
+      "buyers": 1702,
+      "sellers": 1605,
+      "unique_traders": 2281
+     }
+    },
+    "volume_usd": {
+     "m5": "4090.6443641324",
+     "m15": "9869.4071302473",
+     "m30": "26497.03850907",
+     "h1": "78764.4198783162",
+     "h6": "218185.926479994",
+     "h24": "1078937.96993515"
+    },
+    "reserve_in_usd": "207612.1958",
+    "locked_liquidity_percentage": null
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  }
+ },
+ "fetched_at": "2026-12-11T09:10:34.945Z"
+}

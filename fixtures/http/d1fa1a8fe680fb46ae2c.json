@@ -1,0 +1,138 @@
+{
+ "key": "/onchain/networks/solana/pools/5YWwd7kD3aDL9zRCBa7tFtoMVdUEqxm1tpUzKNt7MiPm/info",
+ "path": "/onchain/networks/solana/pools/5YWwd7kD3aDL9zRCBa7tFtoMVdUEqxm1tpUzKNt7MiPm/info",
+ "query": {},
+ "status": 200,
+ "body": {
+  "data": [
+   {
+    "id": "solana_9btacLMicTS4xkHNkGSX28cPYQ2x3H2pzgQJgN2xpump",
+    "type": "token",
+    "attributes": {
+     "address": "9btacLMicTS4xkHNkGSX28cPYQ2x3H2pzgQJgN2xpump",
+     "name": "RESET",
+     "symbol": "RESET",
+     "decimals": 6,
+     "image_url": "https://assets.geckoterminal.com/onym11r0cm55cjm8ienbplucpwrf",
+     "image": {
+      "thumb": "https://assets.geckoterminal.com/zlgje6e5j500lmnyhrsm8kb9la3s",
+      "small": "https://assets.geckoterminal.com/60k4dc41l60q6jlx5mfcyfy3ugps",
+      "large": "https://assets.geckoterminal.com/onym11r0cm55cjm8ienbplucpwrf"
+     },
+     "banner_image_url": null,
+     "coingecko_coin_id": null,
+     "websites": [],
+     "discord_url": null,
+     "farcaster_url": null,
+     "zora_url": null,
+     "telegram_handle": null,
+     "twitter_handle": null,
+     "description": "RESET",
+     "gt_score": 25.896103896103895,
+     "gt_score_details": {
+      "pool": 54.286,
+      "transaction": 64,
+      "creation": 0,
+      "info": 20,
+      "holders": 50
+     },
+     "gt_verified": false,
+     "categories": [
+      "Pump Fun"
+     ],
+     "gt_category_ids": [
+      "pump-fun"
+     ],
+     "holders": {
+      "count": null,
+      "distribution_percentage": null,
+      "last_updated": "2026-12-11T10:12:00Z"
+     },
+     "mint_authority": "no",
+     "freeze_authority": "no",
+     "is_honeypot": "unknown",
+     "is_nsfw": false,
+     "developer_address": "4fGCrZhSVD5MjFQyCLUNmG2whHNN98ChuT5NjwLcE3oE",
+     "developer_holding_percentage": "0.0",
+     "launchpad_details": {
+      "graduation_percentage": 100,
+      "completed": true,
+      "completed_at": "2026-12-11T04:05:49.000Z",
+      "migrated_destination_pool_address": "5YWwd7kD3aDL9zRCBa7tFtoMVdUEqxm1tpUzKNt7MiPm"
+     }
+    },
+    "relationships": {
+     "pool": {
+      "data": {
+       "id": "solana_5YWwd7kD3aDL9zRCBa7tFtoMVdUEqxm1tpUzKNt7MiPm",
+       "type": "pool"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_So11111111111111111111111111111111111111112",
+    "type": "token",
+    "attributes": {
+     "address": "So11111111111111111111111111111111111111112",
+     "name": "Wrapped SOL",
+     "symbol": "SOL",
+     "decimals": 9,
+     "image_url": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+     "image": {
+      "thumb": "https://coin-images.coingecko.com/coins/images/21629/thumb/solana.jpg?1696520989",
+      "small": "https://coin-images.coingecko.com/coins/images/21629/small/solana.jpg?1696520989",
+      "large": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989"
+     },
+     "banner_image_url": null,
+     "coingecko_coin_id": "wrapped-solana",
+     "websites": [
+      "https://solana.com"
+     ],
+     "discord_url": "https://discordapp.com/invite/pquxPsq",
+     "farcaster_url": null,
+     "zora_url": null,
+     "telegram_handle": null,
+     "twitter_handle": "solana",
+     "description": "",
+     "gt_score": 78.18181818181819,
+     "gt_score_details": {
+      "pool": 54.286,
+      "transaction": 100,
+      "creation": 0,
+      "info": 100,
+      "holders": 87.5
+     },
+     "gt_verified": true,
+     "categories": [],
+     "gt_category_ids": [],
+     "holders": {
+      "count": 3919642,
+      "distribution_percentage": {
+       "top_10": "59.5005",
+       "11_20": "4.6798",
+       "21_40": "3.8204",
+       "rest": "31.9993"
+      },
+      "last_updated": "2026-12-11T09:57:45Z"
+     },
+     "mint_authority": "no",
+     "freeze_authority": "no",
+     "is_honeypot": "unknown",
+     "is_nsfw": false,
+     "developer_address": null,
+     "developer_holding_percentage": null
+    },
+    "relationships": {
+     "pool": {
+      "data": {
+       "id": "solana_5YWwd7kD3aDL9zRCBa7tFtoMVdUEqxm1tpUzKNt7MiPm",
+       "type": "pool"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-11T10:13:00.036Z"
+}

@@ -1,0 +1,124 @@
+{
+ "key": "/onchain/networks/solana/tokens/multi/DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn,FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump,BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump?jq_filter=.data[] | {name: .attributes.name, symbol: .attributes.symbol, gt_score: .attributes.gt_score, holders: .attributes.holders, mint_authority: .attributes.mint_authority, freeze_authority: .attributes.freeze_authority}",
+ "path": "/onchain/networks/solana/tokens/multi/DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn,FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump,BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
+ "query": {
+  "jq_filter": ".data[] | {name: .attributes.name, symbol: .attributes.symbol, gt_score: .attributes.gt_score, holders: .attributes.holders, mint_authority: .attributes.mint_authority, freeze_authority: .attributes.freeze_authority}"
+ },
+ "status": 200,
+ "body": {
+  "data": [
+   {
+    "id": "solana_DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn",
+    "type": "token",
+    "attributes": {
+     "address": "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn",
+     "name": "Nikumaru",
+     "symbol": "にくまる",
+     "decimals": 6,
+     "image_url": "https://assets.geckoterminal.com/p1l0vq5lyxkqfqfwrc2aglssqqrr",
+     "coingecko_coin_id": null,
+     "total_supply": "956484056586602.0",
+     "normalized_total_supply": "956484056.586602",
+     "price_usd": "0.00003789671761",
+     "fdv_usd": "36247.60619571",
+     "total_reserve_in_usd": "6307.0012943423008694345626427",
+     "volume_usd": {
+      "h24": "6228.4342604428"
+     },
+     "market_cap_usd": null,
+     "launchpad_details": {
+      "graduation_percentage": 100,
+      "completed": true,
+      "completed_at": "2026-11-19T06:34:18.000Z",
+      "migrated_destination_pool_address": "ASrKL2w883y9oB4XWvhmFcEnQGXwV5WPjEvRe3D7SVBR"
+     }
+    },
+    "relationships": {
+     "top_pools": {
+      "data": [
+       {
+        "id": "solana_ASrKL2w883y9oB4XWvhmFcEnQGXwV5WPjEvRe3D7SVBR",
+        "type": "pool"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "solana_FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump",
+    "type": "token",
+    "attributes": {
+     "address": "FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump",
+     "name": "ピングー",
+     "symbol": "Pingu",
+     "decimals": 6,
+     "image_url": "https://assets.geckoterminal.com/4mpt0x8kyy1sxinvs4jkdqfu74ay",
+     "coingecko_coin_id": null,
+     "total_supply": "1000000000000000.0",
+     "normalized_total_supply": "1000000000.0",
+     "price_usd": "0.000004546600863",
+     "fdv_usd": "4546.6008629607",
+     "total_reserve_in_usd": "2246.36514193054489979295394812",
+     "volume_usd": {
+      "h24": "803.888546061"
+     },
+     "market_cap_usd": null,
+     "launchpad_details": {
+      "graduation_percentage": 100,
+      "completed": true,
+      "completed_at": "2026-11-24T07:00:57.000Z",
+      "migrated_destination_pool_address": "FD4NPwge71aEqp1Hkpd4Kth53rug5HbKtYDtqE64Bt7L"
+     }
+    },
+    "relationships": {
+     "top_pools": {
+      "data": [
+       {
+        "id": "solana_FD4NPwge71aEqp1Hkpd4Kth53rug5HbKtYDtqE64Bt7L",
+        "type": "pool"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "solana_BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
+    "type": "token",
+    "attributes": {
+     "address": "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
+     "name": "Quantiss",
+     "symbol": "QNTS",
+     "decimals": 6,
+     "image_url": "https://assets.geckoterminal.com/a8l3vvkudon1jm8h5bz5agc0va38",
+     "coingecko_coin_id": null,
+     "total_supply": "998929740186462.0",
+     "normalized_total_supply": "998929740.186462",
+     "price_usd": "0.0002074542679",
+     "fdv_usd": "207232.237943224",
+     "total_reserve_in_usd": "15420.535053397598824618843851",
+     "volume_usd": {
+      "h24": "179010.68822988"
+     },
+     "market_cap_usd": null,
+     "launchpad_details": {
+      "graduation_percentage": 100,
+      "completed": true,
+      "completed_at": "2026-12-09T21:04:14.000Z",
+      "migrated_destination_pool_address": "GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1"
+     }
+    },
+    "relationships": {
+     "top_pools": {
+      "data": [
+       {
+        "id": "solana_GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1",
+        "type": "pool"
+       }
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-11T11:02:45.684Z"
+}
