@@ -102,7 +102,10 @@ export function Hero({ summary, live }: { summary: Summary; live: Live | null })
           Poison Pill keeps deployer-written text away from the model, and checks every transaction against CoinGecko data before the wallet signs.
         </p>
         <div className="cta">
-          <a className="btn primary" href="#walkthrough">
+          <a className="btn primary" href="https://youtu.be/HJ18mBetKrI" target="_blank" rel="noreferrer">
+            Watch the demo (2:57)
+          </a>
+          <a className="btn" href="#walkthrough">
             Watch it work
           </a>
           <a className="btn" href="#lab">

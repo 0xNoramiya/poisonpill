@@ -57,6 +57,7 @@ export function App() {
             <a href="#lab">Lab results</a>
             <a href="#how">Inside the layers</a>
             <a href="#install">Install</a>
+            <a href="https://youtu.be/HJ18mBetKrI">Demo video</a>
             <a href="https://github.com/0xNoramiya/poisonpill">GitHub</a>
           </nav>
         </div>
