@@ -57,6 +57,7 @@ export function App() {
             <a href="#lab">Lab results</a>
             <a href="#how">Inside the layers</a>
             <a href="#install">Install</a>
+            <a href="https://github.com/0xNoramiya/poisonpill">GitHub</a>
           </nav>
         </div>
       </header>
@@ -167,7 +168,7 @@ export function App() {
               .
             </p>
           </div>
-          <p>Built for Long Tail, the CoinGecko and Superteam hackathon, December 2026. The runs on this page are replays of recorded lab runs and real mainnet transactions.</p>
+          <p>Built for Long Tail, the CoinGecko and Superteam hackathon, December 2026. The runs on this page are replays of recorded lab runs and real mainnet transactions. Source, run files and method: <a href="https://github.com/0xNoramiya/poisonpill">github.com/0xNoramiya/poisonpill</a>.</p>
         </div>
       </footer>
     </>
