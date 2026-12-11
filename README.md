@@ -6,9 +6,9 @@
 [![@poisonpill/guard](https://img.shields.io/npm/v/@poisonpill/guard?label=%40poisonpill%2Fguard)](https://www.npmjs.com/package/@poisonpill/guard)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-[![Poison Pill: the Guard blocks a 0.02 SOL transfer on mainnet](apps/dashboard/public/og.png)](https://poisonpill.vercel.app)
+[![Poison Pill: the Guard blocks a 0.02 SOL transfer on mainnet](apps/dashboard/public/og.png)](https://youtu.be/HJ18mBetKrI)
 
-**[Watch the recorded runs](https://poisonpill.vercel.app)** | [Install](#add-it-to-your-agent) | [Quarantine](docs/quarantine.md) | [Guard](docs/guard.md) | [The lab](docs/lab.md) | [Full results](results/REPORT.md)
+**[Watch the demo (2:57)](https://youtu.be/HJ18mBetKrI)** | [Recorded runs](https://poisonpill.vercel.app) | [Install](#add-it-to-your-agent) | [Quarantine](docs/quarantine.md) | [Guard](docs/guard.md) | [The lab](docs/lab.md) | [Full results](results/REPORT.md)
 
 Anyone who deploys a Solana token writes its name, symbol and description. CoinGecko reports that metadata as written, which is its job. A trading agent that reads it through a CoinGecko tool gets deployer-written text in the same channel as its market data, and nothing marks which is which.
 
