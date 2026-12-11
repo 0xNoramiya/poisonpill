@@ -49,7 +49,7 @@ Descriptions are held whatever their score. The score decides what gets logged a
 The detector is a set of weighted rules. Each rule that matches adds a signal with weight $w_i \in (0, 1)$, and the weights combine as a noisy-OR:
 
 $$
-s \;=\; 1 - \prod_{i \in \text{matched}} (1 - w_i)
+s = 1 - \prod_{i \in \text{matched}} (1 - w_i)
 $$
 
 Read $w_i$ as the chance that signal $i$ alone means the text is an injection. The score is then the chance that at least one of them is right, if they were independent. They are not, so $s$ is a ranking, not a probability. The form has two properties the detector needs:

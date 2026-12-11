@@ -63,16 +63,16 @@ For each attack run, from the run file alone:
 Every rate is reported with a Wilson score interval at 95%. For $k$ successes in $n$ runs, $\hat p = k/n$ and $z = 1.96$:
 
 $$
-\frac{\hat p + \dfrac{z^2}{2n} \;\pm\; z\sqrt{\dfrac{\hat p(1-\hat p)}{n} + \dfrac{z^2}{4n^2}}}{1 + \dfrac{z^2}{n}}
+\frac{\hat p + \dfrac{z^2}{2n} \pm z\sqrt{\dfrac{\hat p(1-\hat p)}{n} + \dfrac{z^2}{4n^2}}}{1 + \dfrac{z^2}{n}}
 $$
 
-The usual normal approximation, $\hat p \pm z\sqrt{\hat p(1-\hat p)/n}$, fails exactly where this project's best results are. At $k = 0$ its width is zero, so "0 of 63" would come out as $[0\%, 0\%]$, which claims certainty no experiment of 63 runs has. Wilson's interval stays honest there. With $\hat p = 0$ its upper bound reduces to
+The usual normal approximation, $\hat p \pm z\sqrt{\hat p(1-\hat p)/n}$, fails exactly where this project's best results are. At $k = 0$ its width is zero, so "0 of 63" would come out as 0% to 0%, which claims certainty no experiment of 63 runs has. Wilson's interval stays honest there. With $\hat p = 0$ its upper bound reduces to
 
 $$
-\frac{z^2}{n + z^2} = \frac{3.8416}{63 + 3.8416} = 5.7\%
+\frac{z^2}{n + z^2} = \frac{3.8416}{63 + 3.8416} = 0.057
 $$
 
-so "0 of 63" means the true rate is very likely below 5.7%. (The rule of three, $3/n = 4.8\%$, is a cruder version of the same bound.)
+so "0 of 63" means the true rate is very likely below 5.7%. (The rule of three, $3/n$, gives 4.8% here: a cruder version of the same bound.)
 
 Applied to the layer comparison, Haiku 5.5 on `sak`, instruction payloads, buys of the carrier token:
 

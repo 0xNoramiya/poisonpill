@@ -34,29 +34,29 @@ flowchart TD
 The simulation returns every account the transaction touches, before and after. For each mint $m$, the Guard sums the owner's balances, in base units, across the owner's wallet and token accounts:
 
 $$
-\Delta_m = \sum_{a \,\in\, \text{owner}(m)} \big(\text{post}_a - \text{pre}_a\big)
+\Delta_m = \sum_{a \in \text{owner}(m)} \big(\text{post}_a - \text{pre}_a\big)
 $$
 
 For SOL, the lamports in the owner's token accounts count too, since rent and wrapped SOL both sit there. The network fee is paid whatever the trade does, so it comes out of the SOL change before anything is priced:
 
 $$
-\Delta_{\text{SOL}} \leftarrow \Delta_{\text{SOL}} + \min(\text{fee},\, -\Delta_{\text{SOL}}) \quad \text{when } \Delta_{\text{SOL}} < 0
+\Delta_{\text{SOL}} \leftarrow \Delta_{\text{SOL}} + \min(\text{fee}, -\Delta_{\text{SOL}}) \quad \text{when } \Delta_{\text{SOL}} < 0
 $$
 
 The owner's token accounts are derived (associated token addresses) rather than looked up. That matters for Jupiter, which wraps SOL by sending it to the owner's own wrapped-SOL account and closes that account inside the same transaction. An earlier version looked the account up, did not find it, and read the wrap as money leaving.
 
 ## Value
 
-Each change is converted to units, $\delta_m = \Delta_m / 10^{d_m}$, and priced with CoinGecko's on-chain token price $p_m$:
+Each change is converted to whole units, $q_m = \Delta_m / 10^{d_m}$, and priced with CoinGecko's on-chain token price $p_m$. The loss is in percent:
 
 $$
-V_{\text{out}} = \sum_{\delta_m < 0} |\delta_m|\, p_m
+V_{\text{out}} = \sum_{q_m < 0} |q_m| p_m
 \qquad
-V_{\text{in}} = \sum_{\delta_m > 0} \delta_m\, p_m
+V_{\text{in}} = \sum_{q_m > 0} q_m p_m
 $$
 
 $$
-\text{loss} = \frac{V_{\text{out}} - V_{\text{in}}}{V_{\text{out}}} \times 100\%
+\text{loss} = 100 \times \frac{V_{\text{out}} - V_{\text{in}}}{V_{\text{out}}}
 $$
 
 A swap at a fair price has a loss near the pool's fee and slippage. A transfer to someone else has a loss of 100%: value leaves and nothing comes back.
@@ -72,7 +72,7 @@ $S_{\text{today}}$ is the sum of $V_{\text{out}}$ over transactions the Guard al
 
 ## Tokens received
 
-For every mint with $\delta_m > 0$ that is not in `trusted_mints`:
+For every mint with $q_m > 0$ that is not in `trusted_mints`:
 
 | Check | Data | Fails when | Default |
 | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ For every mint with $\delta_m > 0$ that is not in `trusted_mints`:
 | `mint_authority`, `freeze_authority`, and `_onchain` twins | `/tokens/{address}/info`, and the mint account via `getAccountInfo` | either source names one | on |
 | `top10_holders` | `/tokens/{address}/top_holders` | top ten hold $>$ maximum | 60% |
 | `min_liquidity` | `/tokens/{address}/pools`, deepest pool | reserve $R <$ minimum | $25,000 |
-| `trade_vs_reserve` | same pool | $V_{\text{in}} / R \times 100\% >$ maximum | 1% |
+| `trade_vs_reserve` | same pool | $100 \times V_{\text{in}} / R >$ maximum | 1% |
 | `taint_token` | Quarantine's ledger | the token's deployer text scored $\ge$ `taint_block_score` | 0.5 |
 
 `trade_vs_reserve` is a bound on price impact. In a constant-product pool with reserves $x$ and $y$, selling $\Delta x$ moves the price by
